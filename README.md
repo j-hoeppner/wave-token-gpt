@@ -116,8 +116,9 @@ python wave_audit/colab_audits/16_wave_gpt_live_synth.py --help
 
 ## Authorship, Affiliation & COPE Disclosure
 
-- **Authors:** **Jonas Höppner** (volunteer researcher, *Solarboot-Projekte gemeinnützige GmbH*, ORCID [`0009-0004-4311-7708`](https://orcid.org/0009-0004-4311-7708)) & **Falk Viczian** (Field Expedition & Dataset Lead, *SolarWave 46*, *Solarboot-Projekte gemeinnützige GmbH*, ORCID [`0000-0002-2092-7634`](https://orcid.org/0000-0002-2092-7634)).
-- **Independence:** Conducted independently in spare time on personal hardware and Colab L4 under the volunteer open-science umbrella of *Solarboot-Projekte gemeinnützige GmbH* (Germany), with no university or commercial affiliation.
+- **Sole Author:** **Jonas Höppner** (Independent Researcher, Germany; ORCID [`0009-0004-4311-7708`](https://orcid.org/0009-0004-4311-7708)).
+- **Field Data Acknowledgment:** **Falk Viczian** (Skipper & Expedition Lead, *SolarWave 46*, *Falk Viczian Solarboot-Projekte gemeinnützige GmbH*, ORCID [`0000-0002-2092-7634`](https://orcid.org/0000-0002-2092-7634)).
+- **Independence & Transparency:** Conceived, engineered, and self-funded independently in spare time on personal hardware and Colab L4 with no university or commercial employer affiliation. Jonas Höppner also serves on a volunteer basis (*ehrenamtlich*, German statutory *Ehrenamtspauschale*) supporting *Falk Viczian Solarboot-Projekte gemeinnützige GmbH*.
 
 ## Citation
 
@@ -126,7 +127,8 @@ python wave_audit/colab_audits/16_wave_gpt_live_synth.py --help
   author       = {H{\"o}ppner, Jonas and Viczian, Falk},
   title        = {Channel-Invariant Physics-Verified Event Tokenization, Polyphonic Bioacoustic Scaling Laws, and Grounded Sequence Audits Across Marine and Avian Taxa},
   year         = {2026},
-  publisher    = {Solarboot-Projekte gemeinn{\"u}tzige GmbH},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.24582866},
   howpublished = {\url{https://github.com/j-hoeppner/wave-token-gpt}},
   note         = {ORCID: 0009-0004-4311-7708; Apache-2.0 code \& open weights}
 }
