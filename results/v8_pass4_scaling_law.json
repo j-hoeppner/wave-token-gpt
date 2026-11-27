@@ -1,0 +1,458 @@
+{
+  "loso_site": "Garraf_2024",
+  "tracks": {
+    "open": {
+      "total_train_events": 180549,
+      "corpus_events": {
+        "DiNardo2023": 31128,
+        "NOAA_SanctSound": 145587,
+        "DORI_SRKW": 1434,
+        "OpenWhistle": 2400
+      },
+      "points": [
+        {
+          "scale_tag": "10k",
+          "preset": "compact_3m",
+          "n_train_events": 10112,
+          "n_train_sequences": 79,
+          "n_params": 2746778,
+          "wave_gpt_v2_poly_nll": 12.366,
+          "wave_gpt_v2_core_10f_nll": 10.9366,
+          "hmm_nll": 13.3211,
+          "markov_1_nll": 13.5665,
+          "delta_vs_hmm_overall": {
+            "n": 4235,
+            "delta_mean_nats": 0.95506,
+            "ci95_lo": 0.85451,
+            "ci95_hi": 1.0615,
+            "significant_win": true
+          },
+          "delta_vs_hmm_self_bout": {
+            "n": 2498,
+            "delta_mean_nats": 0.12451,
+            "ci95_lo": 0.02251,
+            "ci95_hi": 0.23191,
+            "significant_win": true
+          },
+          "delta_vs_hmm_cross_motif": {
+            "n": 1737,
+            "delta_mean_nats": 2.14949,
+            "ci95_lo": 1.95112,
+            "ci95_hi": 2.3395,
+            "significant_win": true
+          },
+          "delta_vs_shuffle_cross_motif": {
+            "n": 1737,
+            "delta_mean_nats": 0.0,
+            "ci95_lo": 0.0,
+            "ci95_hi": 0.0,
+            "significant_win": false
+          },
+          "beats_all_nulls_overall": false,
+          "beats_all_nulls_self_bout": false,
+          "beats_all_nulls_cross_motif": false,
+          "runtime_s": 104.05
+        },
+        {
+          "scale_tag": "30k",
+          "preset": "compact_3m",
+          "n_train_events": 30080,
+          "n_train_sequences": 235,
+          "n_params": 2746778,
+          "wave_gpt_v2_poly_nll": 12.3788,
+          "wave_gpt_v2_core_10f_nll": 10.9426,
+          "hmm_nll": 13.5652,
+          "markov_1_nll": 13.5913,
+          "delta_vs_hmm_overall": {
+            "n": 4235,
+            "delta_mean_nats": 1.18639,
+            "ci95_lo": 1.09625,
+            "ci95_hi": 1.29163,
+            "significant_win": true
+          },
+          "delta_vs_hmm_self_bout": {
+            "n": 2498,
+            "delta_mean_nats": 0.99886,
+            "ci95_lo": 0.91496,
+            "ci95_hi": 1.08704,
+            "significant_win": true
+          },
+          "delta_vs_hmm_cross_motif": {
+            "n": 1737,
+            "delta_mean_nats": 1.45608,
+            "ci95_lo": 1.25348,
+            "ci95_hi": 1.65799,
+            "significant_win": true
+          },
+          "delta_vs_shuffle_cross_motif": {
+            "n": 1737,
+            "delta_mean_nats": 0.0,
+            "ci95_lo": 0.0,
+            "ci95_hi": 0.0,
+            "significant_win": false
+          },
+          "beats_all_nulls_overall": false,
+          "beats_all_nulls_self_bout": false,
+          "beats_all_nulls_cross_motif": false,
+          "runtime_s": 211.05
+        },
+        {
+          "scale_tag": "75k",
+          "preset": "compact_3m",
+          "n_train_events": 75032,
+          "n_train_sequences": 587,
+          "n_params": 2746778,
+          "wave_gpt_v2_poly_nll": 12.1833,
+          "wave_gpt_v2_core_10f_nll": 10.8523,
+          "hmm_nll": 13.5259,
+          "markov_1_nll": 13.674,
+          "delta_vs_hmm_overall": {
+            "n": 4235,
+            "delta_mean_nats": 1.34257,
+            "ci95_lo": 1.23823,
+            "ci95_hi": 1.44415,
+            "significant_win": true
+          },
+          "delta_vs_hmm_self_bout": {
+            "n": 2498,
+            "delta_mean_nats": 0.95103,
+            "ci95_lo": 0.83419,
+            "ci95_hi": 1.06355,
+            "significant_win": true
+          },
+          "delta_vs_hmm_cross_motif": {
+            "n": 1737,
+            "delta_mean_nats": 1.90564,
+            "ci95_lo": 1.70215,
+            "ci95_hi": 2.1087,
+            "significant_win": true
+          },
+          "delta_vs_shuffle_cross_motif": {
+            "n": 1737,
+            "delta_mean_nats": 0.0,
+            "ci95_lo": 0.0,
+            "ci95_hi": 0.0,
+            "significant_win": false
+          },
+          "beats_all_nulls_overall": false,
+          "beats_all_nulls_self_bout": false,
+          "beats_all_nulls_cross_motif": false,
+          "runtime_s": 253.23
+        },
+        {
+          "scale_tag": "full_compact_3m",
+          "preset": "compact_3m",
+          "n_train_events": 180549,
+          "n_train_sequences": 1413,
+          "n_params": 2746778,
+          "wave_gpt_v2_poly_nll": 11.999,
+          "wave_gpt_v2_core_10f_nll": 10.7476,
+          "hmm_nll": 13.7755,
+          "markov_1_nll": 13.7184,
+          "delta_vs_hmm_overall": {
+            "n": 4235,
+            "delta_mean_nats": 1.77655,
+            "ci95_lo": 1.6828,
+            "ci95_hi": 1.88172,
+            "significant_win": true
+          },
+          "delta_vs_hmm_self_bout": {
+            "n": 2498,
+            "delta_mean_nats": 0.96825,
+            "ci95_lo": 0.87415,
+            "ci95_hi": 1.0634,
+            "significant_win": true
+          },
+          "delta_vs_hmm_cross_motif": {
+            "n": 1737,
+            "delta_mean_nats": 2.93898,
+            "ci95_lo": 2.74435,
+            "ci95_hi": 3.11302,
+            "significant_win": true
+          },
+          "delta_vs_shuffle_cross_motif": {
+            "n": 1737,
+            "delta_mean_nats": 0.0,
+            "ci95_lo": 0.0,
+            "ci95_hi": 0.0,
+            "significant_win": false
+          },
+          "beats_all_nulls_overall": false,
+          "beats_all_nulls_self_bout": false,
+          "beats_all_nulls_cross_motif": false,
+          "runtime_s": 323.79
+        },
+        {
+          "scale_tag": "full_base_12m",
+          "preset": "base_12m",
+          "n_train_events": 180549,
+          "n_train_sequences": 1413,
+          "n_params": 14416166,
+          "wave_gpt_v2_poly_nll": 11.9458,
+          "wave_gpt_v2_core_10f_nll": 10.6651,
+          "hmm_nll": 13.7755,
+          "markov_1_nll": 13.7184,
+          "delta_vs_hmm_overall": {
+            "n": 4235,
+            "delta_mean_nats": 1.82975,
+            "ci95_lo": 1.74229,
+            "ci95_hi": 1.92111,
+            "significant_win": true
+          },
+          "delta_vs_hmm_self_bout": {
+            "n": 2498,
+            "delta_mean_nats": 1.07485,
+            "ci95_lo": 0.98769,
+            "ci95_hi": 1.1647,
+            "significant_win": true
+          },
+          "delta_vs_hmm_cross_motif": {
+            "n": 1737,
+            "delta_mean_nats": 2.91539,
+            "ci95_lo": 2.73492,
+            "ci95_hi": 3.09413,
+            "significant_win": true
+          },
+          "delta_vs_shuffle_cross_motif": {
+            "n": 1737,
+            "delta_mean_nats": 0.0,
+            "ci95_lo": 0.0,
+            "ci95_hi": 0.0,
+            "significant_win": false
+          },
+          "beats_all_nulls_overall": false,
+          "beats_all_nulls_self_bout": false,
+          "beats_all_nulls_cross_motif": false,
+          "runtime_s": 163.66
+        }
+      ]
+    },
+    "research": {
+      "total_train_events": 199563,
+      "corpus_events": {
+        "NOAA_DCLDE_2011": 19014,
+        "DiNardo2023": 31128,
+        "NOAA_SanctSound": 145587,
+        "DORI_SRKW": 1434,
+        "OpenWhistle": 2400
+      },
+      "points": [
+        {
+          "scale_tag": "10k",
+          "preset": "compact_3m",
+          "n_train_events": 10112,
+          "n_train_sequences": 79,
+          "n_params": 2746778,
+          "wave_gpt_v2_poly_nll": 12.559,
+          "wave_gpt_v2_core_10f_nll": 11.1154,
+          "hmm_nll": 13.357,
+          "markov_1_nll": 13.3833,
+          "delta_vs_hmm_overall": {
+            "n": 4235,
+            "delta_mean_nats": 0.79797,
+            "ci95_lo": 0.72994,
+            "ci95_hi": 0.86625,
+            "significant_win": true
+          },
+          "delta_vs_hmm_self_bout": {
+            "n": 2498,
+            "delta_mean_nats": 0.36323,
+            "ci95_lo": 0.28121,
+            "ci95_hi": 0.43792,
+            "significant_win": true
+          },
+          "delta_vs_hmm_cross_motif": {
+            "n": 1737,
+            "delta_mean_nats": 1.42317,
+            "ci95_lo": 1.28251,
+            "ci95_hi": 1.56124,
+            "significant_win": true
+          },
+          "delta_vs_shuffle_cross_motif": {
+            "n": 1737,
+            "delta_mean_nats": 0.0,
+            "ci95_lo": 0.0,
+            "ci95_hi": 0.0,
+            "significant_win": false
+          },
+          "beats_all_nulls_overall": false,
+          "beats_all_nulls_self_bout": false,
+          "beats_all_nulls_cross_motif": false,
+          "runtime_s": 113.49
+        },
+        {
+          "scale_tag": "30k",
+          "preset": "compact_3m",
+          "n_train_events": 30080,
+          "n_train_sequences": 235,
+          "n_params": 2746778,
+          "wave_gpt_v2_poly_nll": 12.6239,
+          "wave_gpt_v2_core_10f_nll": 11.1571,
+          "hmm_nll": 13.77,
+          "markov_1_nll": 13.4402,
+          "delta_vs_hmm_overall": {
+            "n": 4235,
+            "delta_mean_nats": 1.14615,
+            "ci95_lo": 1.05569,
+            "ci95_hi": 1.23428,
+            "significant_win": true
+          },
+          "delta_vs_hmm_self_bout": {
+            "n": 2498,
+            "delta_mean_nats": 0.76952,
+            "ci95_lo": 0.68608,
+            "ci95_hi": 0.85086,
+            "significant_win": true
+          },
+          "delta_vs_hmm_cross_motif": {
+            "n": 1737,
+            "delta_mean_nats": 1.68777,
+            "ci95_lo": 1.51301,
+            "ci95_hi": 1.87205,
+            "significant_win": true
+          },
+          "delta_vs_shuffle_cross_motif": {
+            "n": 1737,
+            "delta_mean_nats": 0.0,
+            "ci95_lo": 0.0,
+            "ci95_hi": 0.0,
+            "significant_win": false
+          },
+          "beats_all_nulls_overall": false,
+          "beats_all_nulls_self_bout": false,
+          "beats_all_nulls_cross_motif": false,
+          "runtime_s": 197.71
+        },
+        {
+          "scale_tag": "75k",
+          "preset": "compact_3m",
+          "n_train_events": 75078,
+          "n_train_sequences": 587,
+          "n_params": 2746778,
+          "wave_gpt_v2_poly_nll": 12.172,
+          "wave_gpt_v2_core_10f_nll": 10.8318,
+          "hmm_nll": 13.316,
+          "markov_1_nll": 13.4324,
+          "delta_vs_hmm_overall": {
+            "n": 4235,
+            "delta_mean_nats": 1.14397,
+            "ci95_lo": 1.05324,
+            "ci95_hi": 1.24407,
+            "significant_win": true
+          },
+          "delta_vs_hmm_self_bout": {
+            "n": 2498,
+            "delta_mean_nats": 0.39384,
+            "ci95_lo": 0.30563,
+            "ci95_hi": 0.47823,
+            "significant_win": true
+          },
+          "delta_vs_hmm_cross_motif": {
+            "n": 1737,
+            "delta_mean_nats": 2.22273,
+            "ci95_lo": 2.0275,
+            "ci95_hi": 2.40919,
+            "significant_win": true
+          },
+          "delta_vs_shuffle_cross_motif": {
+            "n": 1737,
+            "delta_mean_nats": 0.0,
+            "ci95_lo": 0.0,
+            "ci95_hi": 0.0,
+            "significant_win": false
+          },
+          "beats_all_nulls_overall": false,
+          "beats_all_nulls_self_bout": false,
+          "beats_all_nulls_cross_motif": false,
+          "runtime_s": 262.04
+        },
+        {
+          "scale_tag": "full_compact_3m",
+          "preset": "compact_3m",
+          "n_train_events": 199563,
+          "n_train_sequences": 1562,
+          "n_params": 2746778,
+          "wave_gpt_v2_poly_nll": 11.8433,
+          "wave_gpt_v2_core_10f_nll": 10.6003,
+          "hmm_nll": 13.9782,
+          "markov_1_nll": 13.4293,
+          "delta_vs_hmm_overall": {
+            "n": 4235,
+            "delta_mean_nats": 2.13491,
+            "ci95_lo": 2.04943,
+            "ci95_hi": 2.22701,
+            "significant_win": true
+          },
+          "delta_vs_hmm_self_bout": {
+            "n": 2498,
+            "delta_mean_nats": 1.6615,
+            "ci95_lo": 1.56887,
+            "ci95_hi": 1.75318,
+            "significant_win": true
+          },
+          "delta_vs_hmm_cross_motif": {
+            "n": 1737,
+            "delta_mean_nats": 2.81572,
+            "ci95_lo": 2.61594,
+            "ci95_hi": 3.00418,
+            "significant_win": true
+          },
+          "delta_vs_shuffle_cross_motif": {
+            "n": 1737,
+            "delta_mean_nats": 0.0,
+            "ci95_lo": 0.0,
+            "ci95_hi": 0.0,
+            "significant_win": false
+          },
+          "beats_all_nulls_overall": false,
+          "beats_all_nulls_self_bout": false,
+          "beats_all_nulls_cross_motif": false,
+          "runtime_s": 368.53
+        },
+        {
+          "scale_tag": "full_base_12m",
+          "preset": "base_12m",
+          "n_train_events": 199563,
+          "n_train_sequences": 1562,
+          "n_params": 14416166,
+          "wave_gpt_v2_poly_nll": 11.8803,
+          "wave_gpt_v2_core_10f_nll": 10.6402,
+          "hmm_nll": 13.9782,
+          "markov_1_nll": 13.4293,
+          "delta_vs_hmm_overall": {
+            "n": 4235,
+            "delta_mean_nats": 2.0979,
+            "ci95_lo": 2.01474,
+            "ci95_hi": 2.18556,
+            "significant_win": true
+          },
+          "delta_vs_hmm_self_bout": {
+            "n": 2498,
+            "delta_mean_nats": 1.70279,
+            "ci95_lo": 1.6188,
+            "ci95_hi": 1.79185,
+            "significant_win": true
+          },
+          "delta_vs_hmm_cross_motif": {
+            "n": 1737,
+            "delta_mean_nats": 2.66611,
+            "ci95_lo": 2.48191,
+            "ci95_hi": 2.84325,
+            "significant_win": true
+          },
+          "delta_vs_shuffle_cross_motif": {
+            "n": 1737,
+            "delta_mean_nats": 0.0,
+            "ci95_lo": 0.0,
+            "ci95_hi": 0.0,
+            "significant_win": false
+          },
+          "beats_all_nulls_overall": false,
+          "beats_all_nulls_self_bout": false,
+          "beats_all_nulls_cross_motif": false,
+          "runtime_s": 179.14
+        }
+      ]
+    }
+  }
+}

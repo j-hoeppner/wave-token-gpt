@@ -1,0 +1,3894 @@
+{
+  "project": "German Winter Birds (WAVE-Token v2) Call-Meaning Decoder & Clean Physics Synth",
+  "timestamp_utc": "2026-11-26T18:21:26Z",
+  "runtime_s": 834.78,
+  "wildlife_care_note": "WILDLIFE-CARE & WINTER ETHICS NOTE (Naturschutz-Hinweis):\n  * Winter birds in Germany operate on razor-thin overnight fat reserves.\n  * PLAYBACK: If you play synthesized calls near a feeder, use ONLY gentle, low-volume\n    contact/food calls (e.g. kohlmeise_contact_food.wav, haussperling_feeder_recruitment.wav)\n    for a few seconds at most — never loop continuously.\n  * DO NOT SPAM ALARM CALLS: Decode incoming alarm calls (mobbing 'D', ground 'tic'/'tix',\n    aerial 'seet'/'tseee'/'sriee') passively with --listen / --decode to spot cats or hawks,\n    rather than broadcasting danger alarms that force birds to flee feeders and burn calories.",
+  "dataset": {
+    "source": "Hugging Face DBD-research-group/BirdSet (XCM_metadata.parquet) + Xeno-canto open audio streams",
+    "n_clips_total": 223,
+    "n_verified_events_total": 4998,
+    "n_clips_de_dach": 170,
+    "n_unique_recordists": 93,
+    "clips_per_species_x_meaning": {
+      "gretit1": {
+        "contact_food": 15,
+        "alarm_danger": 15,
+        "song": 15
+      },
+      "blutit": {
+        "contact_food": 15,
+        "alarm_danger": 15,
+        "song": 15
+      },
+      "eurrob1": {
+        "contact_food": 13,
+        "alarm_danger": 15,
+        "song": 15
+      },
+      "eurbla": {
+        "contact_food": 15,
+        "alarm_danger": 15,
+        "song": 15
+      },
+      "houspa": {
+        "contact_food": 15,
+        "alarm_danger": 15,
+        "song": 15
+      }
+    },
+    "licenses": {
+      "//creativecommons.org/licenses/by-nc-sa/3.0/": 23,
+      "//creativecommons.org/licenses/by-nc-sa/4.0/": 196,
+      "//creativecommons.org/licenses/by-sa/4.0/": 1,
+      "//creativecommons.org/licenses/by-nc/4.0/": 1,
+      "//creativecommons.org/publicdomain/zero/1.0/": 2
+    },
+    "fetch_failures": 36,
+    "empty_audit_skips": 0,
+    "sample_provenance": [
+      {
+        "xc_id": 121377,
+        "species": "gretit1",
+        "german": "Kohlmeise",
+        "meaning": "contact_food",
+        "call_type_raw": "call",
+        "recordist": "Volker Arnold",
+        "geo_zone": "DE_North",
+        "license": "//creativecommons.org/licenses/by-nc-sa/3.0/",
+        "n_events": 24,
+        "f_median_hz": 7123.4,
+        "sample_tokens": [
+          "<IMP|T_INIT|F10|D2|S2-2-2-1|R0_IMP_B0|OV0>",
+          "<IMP|T0|F10|D2|S2-2-2-1|R0_IMP_B0|OV0>",
+          "<PUL|T0|F11|D2|S2-2-2-1|R_HI_P_B0|OV0>"
+        ]
+      },
+      {
+        "xc_id": 826350,
+        "species": "gretit1",
+        "german": "Kohlmeise",
+        "meaning": "alarm_danger",
+        "call_type_raw": "alarm call, call",
+        "recordist": "Manuel Tacke",
+        "geo_zone": "DE_North",
+        "license": "//creativecommons.org/licenses/by-nc-sa/4.0/",
+        "n_events": 24,
+        "f_median_hz": 7234.4,
+        "sample_tokens": [
+          "<TON|T_INIT|F08|D3|S2-2-2-1|R0_H1_B0|OV0>",
+          "<PUL|T1|F09|D3|S2-2-2-1|R_HI_P_B0|OV0>",
+          "<TON|OVL|F10|D3|S2-2-2-1|R0_H2_B0|OV1>"
+        ]
+      },
+      {
+        "xc_id": 357767,
+        "species": "gretit1",
+        "german": "Kohlmeise",
+        "meaning": "song",
+        "call_type_raw": "song",
+        "recordist": "Jerome Fischer",
+        "geo_zone": "DE_South",
+        "license": "//creativecommons.org/licenses/by-nc-sa/4.0/",
+        "n_events": 24,
+        "f_median_hz": 4239.2,
+        "sample_tokens": [
+          "<TON|T_INIT|F09|D2|S2-2-2-1|R0_H2_B0|OV0>",
+          "<TON|OVL|F09|D3|S2-2-2-1|R0_H3P_B0|OV1>",
+          "<TON|OVL|F09|D4|S2-2-2-1|R0_H2_B1|OV1>"
+        ]
+      },
+      {
+        "xc_id": 315674,
+        "species": "blutit",
+        "german": "Blaumeise",
+        "meaning": "contact_food",
+        "call_type_raw": "call",
+        "recordist": "Paul Ehlers",
+        "geo_zone": "DE_North",
+        "license": "//creativecommons.org/licenses/by-nc-sa/4.0/",
+        "n_events": 24,
+        "f_median_hz": 3931.9,
+        "sample_tokens": [
+          "<TON|T_INIT|F09|D2|S2-2-2-1|R0_H1_B0|OV0>",
+          "<TON|T0|F08|D3|S2-2-2-1|R0_H1_B1|OV0>",
+          "<TON|OVL|F09|D2|S2-2-2-1|R0_H1_B0|OV1>"
+        ]
+      },
+      {
+        "xc_id": 384605,
+        "species": "blutit",
+        "german": "Blaumeise",
+        "meaning": "song",
+        "call_type_raw": "song",
+        "recordist": "Timo Schnabel",
+        "geo_zone": "DE_South",
+        "license": "//creativecommons.org/licenses/by-nc-sa/4.0/",
+        "n_events": 24,
+        "f_median_hz": 5752.9,
+        "sample_tokens": [
+          "<TON|T_INIT|F10|D3|S2-2-2-1|R0_H1_B0|OV0>",
+          "<PUL|OVL|F08|D3|S2-2-2-1|R_HI_P_B0|OV1>",
+          "<PUL|OVL|F10|D3|S2-2-2-1|R_HI_P_B0|OV1>"
+        ]
+      },
+      {
+        "xc_id": 260238,
+        "species": "eurrob1",
+        "german": "Rotkehlchen",
+        "meaning": "contact_food",
+        "call_type_raw": "call",
+        "recordist": "Sonnenburg",
+        "geo_zone": "DE_North",
+        "license": "//creativecommons.org/licenses/by-nc-sa/4.0/",
+        "n_events": 24,
+        "f_median_hz": 3789.9,
+        "sample_tokens": [
+          "<PUL|T_INIT|F09|D3|S2-2-2-1|R_HI_P_B0|OV0>",
+          "<IMP|OVL|F10|D5|S2-2-2-1|R0_IMP_B0|OV1>",
+          "<PUL|OVL|F09|D3|S2-2-2-1|R_HI_P_B0|OV1>"
+        ]
+      },
+      {
+        "xc_id": 661755,
+        "species": "eurrob1",
+        "german": "Rotkehlchen",
+        "meaning": "alarm_danger",
+        "call_type_raw": "alarm call",
+        "recordist": "W. Agster",
+        "geo_zone": "DE_South",
+        "license": "//creativecommons.org/licenses/by-nc-sa/4.0/",
+        "n_events": 24,
+        "f_median_hz": 5732.6,
+        "sample_tokens": [
+          "<TON|T_INIT|F10|D3|S2-2-2-1|R0_H2_B0|OV0>",
+          "<PUL|OVL|F07|D2|S2-2-2-1|R_HI_P_B0|OV1>",
+          "<IMP|OVL|F09|D4|S2-2-2-1|R0_IMP_B0|OV1>"
+        ]
+      },
+      {
+        "xc_id": 793601,
+        "species": "eurrob1",
+        "german": "Rotkehlchen",
+        "meaning": "song",
+        "call_type_raw": "song",
+        "recordist": "Johannes Dag Mayer",
+        "geo_zone": "DE_South",
+        "license": "//creativecommons.org/licenses/by-nc-sa/4.0/",
+        "n_events": 24,
+        "f_median_hz": 4158.3,
+        "sample_tokens": [
+          "<TON|T_INIT|F09|D2|S2-2-2-1|R0_H2_B0|OV0>",
+          "<TON|T0|F09|D2|S2-2-2-1|R0_H1_B0|OV0>",
+          "<TON|T1|F10|D3|S2-2-2-1|R0_H2_B0|OV0>"
+        ]
+      },
+      {
+        "xc_id": 827596,
+        "species": "eurbla",
+        "german": "Amsel",
+        "meaning": "contact_food",
+        "call_type_raw": "call",
+        "recordist": "Beatrix Saadi-Varchmin",
+        "geo_zone": "DE_South",
+        "license": "//creativecommons.org/licenses/by-nc-sa/4.0/",
+        "n_events": 24,
+        "f_median_hz": 3259.0,
+        "sample_tokens": [
+          "<TON|T_INIT|F09|D5|S2-1-2-1|R0_H1_B0|OV0>",
+          "<PUL|OVL|F11|D2|S2-2-2-1|R_HI_P_B0|OV1>",
+          "<PUL|OVL|F10|D3|S2-2-2-1|R_HI_P_B0|OV1>"
+        ]
+      },
+      {
+        "xc_id": 826077,
+        "species": "eurbla",
+        "german": "Amsel",
+        "meaning": "alarm_danger",
+        "call_type_raw": "alarm call",
+        "recordist": "Olli Juhnke",
+        "geo_zone": "DE_North",
+        "license": "//creativecommons.org/licenses/by-nc-sa/4.0/",
+        "n_events": 24,
+        "f_median_hz": 3113.1,
+        "sample_tokens": [
+          "<TON|T_INIT|F09|D2|S2-2-2-1|R0_H1_B0|OV0>",
+          "<PUL|OVL|F09|D3|S2-2-2-1|R_HI_P_B0|OV1>",
+          "<PUL|T2|F08|D2|S2-2-2-1|R_HI_P_B0|OV0>"
+        ]
+      },
+      {
+        "xc_id": 820872,
+        "species": "houspa",
+        "german": "Haussperling",
+        "meaning": "alarm_danger",
+        "call_type_raw": "alarm call",
+        "recordist": "Johannes Worona",
+        "geo_zone": "DE_North",
+        "license": "//creativecommons.org/licenses/by-nc-sa/4.0/",
+        "n_events": 24,
+        "f_median_hz": 3511.0,
+        "sample_tokens": [
+          "<PUL|T_INIT|F11|D2|S2-2-2-1|R_HI_P_B0|OV0>",
+          "<PUL|OVL|F10|D3|S2-2-2-1|R_HI_P_B0|OV1>",
+          "<PUL|OVL|F08|D2|S2-2-2-1|R_HI_P_B0|OV1>"
+        ]
+      },
+      {
+        "xc_id": 812026,
+        "species": "houspa",
+        "german": "Haussperling",
+        "meaning": "song",
+        "call_type_raw": "song",
+        "recordist": "Pascal Christe",
+        "geo_zone": "DE_South",
+        "license": "//creativecommons.org/licenses/by-sa/4.0/",
+        "n_events": 24,
+        "f_median_hz": 4411.0,
+        "sample_tokens": [
+          "<IMP|T_INIT|F09|D3|S2-2-2-1|R0_IMP_B0|OV0>",
+          "<PUL|OVL|F09|D2|S2-2-2-1|R_HI_P_B0|OV1>",
+          "<PUL|OVL|F08|D2|S2-2-2-1|R_HI_P_B0|OV1>"
+        ]
+      },
+      {
+        "xc_id": 297999,
+        "species": "gretit1",
+        "german": "Kohlmeise",
+        "meaning": "contact_food",
+        "call_type_raw": "call",
+        "recordist": "Jerome Fischer",
+        "geo_zone": "DE_South",
+        "license": "//creativecommons.org/licenses/by-nc-sa/4.0/",
+        "n_events": 24,
+        "f_median_hz": 5544.5,
+        "sample_tokens": [
+          "<TON|T_INIT|F10|D2|S2-2-2-1|R0_H1_B0|OV0>",
+          "<TON|T0|F09|D2|S2-2-2-1|R0_H3P_B0|OV0>",
+          "<PUL|OVL|F07|D3|S2-2-2-1|R_HI_P_B0|OV1>"
+        ]
+      },
+      {
+        "xc_id": 548678,
+        "species": "gretit1",
+        "german": "Kohlmeise",
+        "meaning": "alarm_danger",
+        "call_type_raw": "alarm call",
+        "recordist": "Michael Widmer",
+        "geo_zone": "DE_South",
+        "license": "//creativecommons.org/licenses/by-nc-sa/4.0/",
+        "n_events": 24,
+        "f_median_hz": 3655.2,
+        "sample_tokens": [
+          "<TON|T_INIT|F08|D2|S2-2-2-1|R0_H1_B0|OV0>",
+          "<TON|T1|F10|D4|S2-2-2-1|R0_H2_B1|OV0>",
+          "<PUL|OVL|F08|D3|S2-2-2-1|R_HI_P_B0|OV1>"
+        ]
+      },
+      {
+        "xc_id": 118576,
+        "species": "gretit1",
+        "german": "Kohlmeise",
+        "meaning": "song",
+        "call_type_raw": "song",
+        "recordist": "Hemprich,M.",
+        "geo_zone": "DE_South",
+        "license": "//creativecommons.org/licenses/by-nc-sa/3.0/",
+        "n_events": 24,
+        "f_median_hz": 5527.5,
+        "sample_tokens": [
+          "<TON|T_INIT|F09|D4|S2-2-2-1|R0_H1_B1|OV0>",
+          "<TON|OVL|F09|D4|S2-2-2-1|R0_H1_B1|OV1>",
+          "<TON|OVL|F10|D4|S2-2-2-1|R0_H2_B0|OV1>"
+        ]
+      },
+      {
+        "xc_id": 144328,
+        "species": "blutit",
+        "german": "Blaumeise",
+        "meaning": "contact_food",
+        "call_type_raw": "call",
+        "recordist": "Buhl Johannes",
+        "geo_zone": "DE_South",
+        "license": "//creativecommons.org/licenses/by-nc-sa/3.0/",
+        "n_events": 24,
+        "f_median_hz": 4231.8,
+        "sample_tokens": [
+          "<PUL|T_INIT|F08|D4|S2-2-2-1|R_HI_P_B0|OV0>",
+          "<PUL|OVL|F06|D2|S2-2-2-1|R_HI_P_B0|OV1>",
+          "<PUL|OVL|F06|D2|S2-2-2-1|R_HI_P_B0|OV1>"
+        ]
+      },
+      {
+        "xc_id": 356115,
+        "species": "blutit",
+        "german": "Blaumeise",
+        "meaning": "alarm_danger",
+        "call_type_raw": "alarm call",
+        "recordist": "Stanislas Wroza",
+        "geo_zone": "DE_South",
+        "license": "//creativecommons.org/licenses/by-nc-sa/4.0/",
+        "n_events": 24,
+        "f_median_hz": 3360.6,
+        "sample_tokens": [
+          "<TON|T_INIT|F07|D3|S2-2-2-1|R0_H1_B1|OV0>",
+          "<IMP|OVL|F06|D3|S2-3-1-1|R0_IMP_B0|OV1>",
+          "<TON|T2|F10|D5|S2-2-2-1|R0_H2_B0|OV0>"
+        ]
+      },
+      {
+        "xc_id": 301060,
+        "species": "blutit",
+        "german": "Blaumeise",
+        "meaning": "song",
+        "call_type_raw": "song",
+        "recordist": "Matthias Hemprich",
+        "geo_zone": "DE_South",
+        "license": "//creativecommons.org/licenses/by-nc-sa/4.0/",
+        "n_events": 24,
+        "f_median_hz": 5188.2,
+        "sample_tokens": [
+          "<TON|T_INIT|F11|D2|S2-2-2-1|R0_H1_B0|OV0>",
+          "<TON|T2|F10|D5|S2-2-2-1|R0_H2_B1|OV0>",
+          "<PUL|OVL|F09|D2|S2-2-2-1|R_HI_P_B0|OV1>"
+        ]
+      },
+      {
+        "xc_id": 473877,
+        "species": "eurrob1",
+        "german": "Rotkehlchen",
+        "meaning": "contact_food",
+        "call_type_raw": "call",
+        "recordist": "W. Agster",
+        "geo_zone": "DE_South",
+        "license": "//creativecommons.org/licenses/by-nc-sa/4.0/",
+        "n_events": 24,
+        "f_median_hz": 7798.9,
+        "sample_tokens": [
+          "<PUL|T_INIT|F11|D2|S2-2-2-1|R_HI_P_B0|OV0>",
+          "<PUL|OVL|F10|D2|S2-2-2-1|R_HI_P_B0|OV1>",
+          "<PUL|OVL|F09|D2|S2-2-2-1|R_HI_P_B0|OV1>"
+        ]
+      },
+      {
+        "xc_id": 819706,
+        "species": "eurrob1",
+        "german": "Rotkehlchen",
+        "meaning": "alarm_danger",
+        "call_type_raw": "alarm call",
+        "recordist": "Penegal",
+        "geo_zone": "DE_South",
+        "license": "//creativecommons.org/licenses/by-nc-sa/4.0/",
+        "n_events": 24,
+        "f_median_hz": 3960.9,
+        "sample_tokens": [
+          "<TON|T_INIT|F09|D4|S2-2-2-1|R0_H1_B0|OV0>",
+          "<TON|OVL|F10|D3|S2-2-2-1|R0_H1_B0|OV1>",
+          "<TON|OVL|F09|D4|S2-2-2-1|R0_H2_B1|OV1>"
+        ]
+      },
+      {
+        "xc_id": 306198,
+        "species": "eurrob1",
+        "german": "Rotkehlchen",
+        "meaning": "song",
+        "call_type_raw": "song",
+        "recordist": "Sonnenburg",
+        "geo_zone": "DE_North",
+        "license": "//creativecommons.org/licenses/by-nc-sa/4.0/",
+        "n_events": 24,
+        "f_median_hz": 7348.2,
+        "sample_tokens": [
+          "<TON|T_INIT|F10|D2|S2-2-2-1|R0_H2_B0|OV0>",
+          "<TON|T1|F09|D2|S2-2-2-1|R0_H1_B1|OV0>",
+          "<PUL|OVL|F08|D2|S2-2-2-1|R_HI_P_B0|OV1>"
+        ]
+      },
+      {
+        "xc_id": 841146,
+        "species": "eurbla",
+        "german": "Amsel",
+        "meaning": "contact_food",
+        "call_type_raw": "call, flight call, nocturnal flight call",
+        "recordist": "Johannes Dag Mayer",
+        "geo_zone": "DE_South",
+        "license": "//creativecommons.org/licenses/by-nc-sa/4.0/",
+        "n_events": 10,
+        "f_median_hz": 2309.2,
+        "sample_tokens": [
+          "<TON|T_INIT|F10|D4|S2-2-2-1|R0_H1_B0|OV0>",
+          "<PUL|OVL|F07|D2|S2-2-2-1|R_HI_P_B0|OV1>",
+          "<PUL|OVL|F06|D2|S2-2-2-1|R_HI_P_B0|OV1>"
+        ]
+      },
+      {
+        "xc_id": 123588,
+        "species": "eurbla",
+        "german": "Amsel",
+        "meaning": "alarm_danger",
+        "call_type_raw": "alarm call",
+        "recordist": "Volker Arnold",
+        "geo_zone": "DE_North",
+        "license": "//creativecommons.org/licenses/by-nc-sa/3.0/",
+        "n_events": 24,
+        "f_median_hz": 4542.1,
+        "sample_tokens": [
+          "<TON|T_INIT|F09|D2|S2-2-2-1|R0_H1_B0|OV0>",
+          "<TON|T1|F09|D2|S2-2-2-1|R0_H1_B0|OV0>",
+          "<TON|T1|F09|D2|S2-2-2-1|R0_H2_B0|OV0>"
+        ]
+      },
+      {
+        "xc_id": 764739,
+        "species": "eurbla",
+        "german": "Amsel",
+        "meaning": "song",
+        "call_type_raw": "song",
+        "recordist": "brickegickel",
+        "geo_zone": "DE_South",
+        "license": "//creativecommons.org/licenses/by-nc-sa/4.0/",
+        "n_events": 12,
+        "f_median_hz": 3340.4,
+        "sample_tokens": [
+          "<TON|T_INIT|F08|D4|S2-2-2-1|R0_H1_B0|OV0>",
+          "<TON|OVL|F09|D4|S2-2-2-1|R0_H1_B1|OV1>",
+          "<TON|OVL|F10|D3|S2-2-2-1|R0_H1_B1|OV1>"
+        ]
+      },
+      {
+        "xc_id": 344306,
+        "species": "houspa",
+        "german": "Haussperling",
+        "meaning": "contact_food",
+        "call_type_raw": "call",
+        "recordist": "Timo Schnabel",
+        "geo_zone": "DE_North",
+        "license": "//creativecommons.org/licenses/by-nc-sa/4.0/",
+        "n_events": 24,
+        "f_median_hz": 4934.2,
+        "sample_tokens": [
+          "<TON|T_INIT|F08|D4|S1-3-2-1|R0_H3P_B0|OV0>",
+          "<PUL|OVL|F10|D2|S2-2-2-1|R_HI_P_B0|OV1>",
+          "<PUL|OVL|F09|D3|S2-2-2-1|R_HI_P_B0|OV1>"
+        ]
+      }
+    ]
+  },
+  "classification_results": {
+    "species_5class_clip_recordist_grouped": {
+      "wave_token_v2_47d": {
+        "n_samples": 223,
+        "n_classes": 5,
+        "n_splits": 5,
+        "classes": [
+          "blutit",
+          "eurbla",
+          "eurrob1",
+          "gretit1",
+          "houspa"
+        ],
+        "chance_acc": 0.2018,
+        "linear_acc": 0.3946,
+        "linear_macro_f1": 0.394,
+        "mlp_acc": 0.4036,
+        "mlp_macro_f1": 0.4021,
+        "silhouette": -0.0212,
+        "linear_confusion_matrix": [
+          [
+            16,
+            5,
+            14,
+            6,
+            4
+          ],
+          [
+            5,
+            14,
+            8,
+            7,
+            11
+          ],
+          [
+            11,
+            7,
+            16,
+            7,
+            2
+          ],
+          [
+            4,
+            7,
+            6,
+            20,
+            8
+          ],
+          [
+            1,
+            12,
+            3,
+            7,
+            22
+          ]
+        ]
+      },
+      "raw_pcen_64d": {
+        "n_samples": 223,
+        "n_classes": 5,
+        "n_splits": 5,
+        "classes": [
+          "blutit",
+          "eurbla",
+          "eurrob1",
+          "gretit1",
+          "houspa"
+        ],
+        "chance_acc": 0.2018,
+        "linear_acc": 0.3498,
+        "linear_macro_f1": 0.3508,
+        "mlp_acc": 0.3139,
+        "mlp_macro_f1": 0.3122,
+        "silhouette": -0.0689,
+        "linear_confusion_matrix": [
+          [
+            18,
+            7,
+            7,
+            8,
+            5
+          ],
+          [
+            5,
+            12,
+            10,
+            5,
+            13
+          ],
+          [
+            13,
+            7,
+            18,
+            2,
+            3
+          ],
+          [
+            10,
+            7,
+            8,
+            15,
+            5
+          ],
+          [
+            5,
+            16,
+            3,
+            6,
+            15
+          ]
+        ]
+      }
+    },
+    "species_5class_event_recording_grouped": {
+      "wave_token_v2_20d": {
+        "n_samples": 4998,
+        "n_classes": 5,
+        "n_splits": 5,
+        "classes": [
+          "blutit",
+          "eurbla",
+          "eurrob1",
+          "gretit1",
+          "houspa"
+        ],
+        "chance_acc": 0.2119,
+        "linear_acc": 0.3023,
+        "linear_macro_f1": 0.2938,
+        "mlp_acc": 0.3133,
+        "mlp_macro_f1": 0.3118,
+        "silhouette": -0.0265,
+        "linear_confusion_matrix": [
+          [
+            356,
+            110,
+            176,
+            138,
+            217
+          ],
+          [
+            193,
+            219,
+            141,
+            142,
+            279
+          ],
+          [
+            251,
+            124,
+            212,
+            157,
+            200
+          ],
+          [
+            235,
+            164,
+            175,
+            233,
+            252
+          ],
+          [
+            159,
+            169,
+            82,
+            123,
+            491
+          ]
+        ]
+      },
+      "raw_pcen_64d": {
+        "n_samples": 4998,
+        "n_classes": 5,
+        "n_splits": 5,
+        "classes": [
+          "blutit",
+          "eurbla",
+          "eurrob1",
+          "gretit1",
+          "houspa"
+        ],
+        "chance_acc": 0.2119,
+        "linear_acc": 0.2823,
+        "linear_macro_f1": 0.2815,
+        "mlp_acc": 0.2857,
+        "mlp_macro_f1": 0.286,
+        "silhouette": -0.0472,
+        "linear_confusion_matrix": [
+          [
+            312,
+            199,
+            183,
+            153,
+            150
+          ],
+          [
+            182,
+            334,
+            138,
+            138,
+            182
+          ],
+          [
+            248,
+            173,
+            258,
+            157,
+            108
+          ],
+          [
+            239,
+            242,
+            186,
+            221,
+            171
+          ],
+          [
+            192,
+            238,
+            121,
+            187,
+            286
+          ]
+        ]
+      }
+    },
+    "call_meaning_3class_clip_recordist_grouped": {
+      "wave_token_v2_47d": {
+        "n_samples": 223,
+        "n_classes": 3,
+        "n_splits": 5,
+        "classes": [
+          "alarm_danger",
+          "contact_food",
+          "song"
+        ],
+        "chance_acc": 0.3363,
+        "linear_acc": 0.4709,
+        "linear_macro_f1": 0.4676,
+        "mlp_acc": 0.5022,
+        "mlp_macro_f1": 0.4999,
+        "silhouette": 0.0088,
+        "linear_confusion_matrix": [
+          [
+            32,
+            23,
+            20
+          ],
+          [
+            28,
+            28,
+            17
+          ],
+          [
+            14,
+            16,
+            45
+          ]
+        ]
+      },
+      "raw_pcen_64d": {
+        "n_samples": 223,
+        "n_classes": 3,
+        "n_splits": 5,
+        "classes": [
+          "alarm_danger",
+          "contact_food",
+          "song"
+        ],
+        "chance_acc": 0.3363,
+        "linear_acc": 0.426,
+        "linear_macro_f1": 0.4292,
+        "mlp_acc": 0.3901,
+        "mlp_macro_f1": 0.3898,
+        "silhouette": -0.0434,
+        "linear_confusion_matrix": [
+          [
+            32,
+            31,
+            12
+          ],
+          [
+            29,
+            29,
+            15
+          ],
+          [
+            17,
+            24,
+            34
+          ]
+        ]
+      }
+    },
+    "call_meaning_3class_event_recording_grouped": {
+      "wave_token_v2_20d": {
+        "n_samples": 4998,
+        "n_classes": 3,
+        "n_splits": 5,
+        "classes": [
+          "alarm_danger",
+          "contact_food",
+          "song"
+        ],
+        "chance_acc": 0.3521,
+        "linear_acc": 0.4134,
+        "linear_macro_f1": 0.4074,
+        "mlp_acc": 0.3938,
+        "mlp_macro_f1": 0.3876,
+        "silhouette": -0.0116,
+        "linear_confusion_matrix": [
+          [
+            668,
+            544,
+            498
+          ],
+          [
+            574,
+            481,
+            473
+          ],
+          [
+            430,
+            413,
+            917
+          ]
+        ]
+      },
+      "raw_pcen_64d": {
+        "n_samples": 4998,
+        "n_classes": 3,
+        "n_splits": 5,
+        "classes": [
+          "alarm_danger",
+          "contact_food",
+          "song"
+        ],
+        "chance_acc": 0.3521,
+        "linear_acc": 0.376,
+        "linear_macro_f1": 0.3737,
+        "mlp_acc": 0.3762,
+        "mlp_macro_f1": 0.3733,
+        "silhouette": -0.0273,
+        "linear_confusion_matrix": [
+          [
+            704,
+            563,
+            443
+          ],
+          [
+            589,
+            478,
+            461
+          ],
+          [
+            569,
+            494,
+            697
+          ]
+        ]
+      }
+    },
+    "per_species_call_meaning_clip": {
+      "gretit1": {
+        "german": "Kohlmeise",
+        "scientific": "Parus major",
+        "wave_token_v2": {
+          "n_samples": 45,
+          "n_classes": 3,
+          "n_splits": 5,
+          "classes": [
+            "alarm_danger",
+            "contact_food",
+            "song"
+          ],
+          "chance_acc": 0.3333,
+          "linear_acc": 0.7556,
+          "linear_macro_f1": 0.7609,
+          "mlp_acc": 0.7556,
+          "mlp_macro_f1": 0.7556,
+          "silhouette": 0.0711,
+          "linear_confusion_matrix": [
+            [
+              11,
+              4,
+              0
+            ],
+            [
+              5,
+              10,
+              0
+            ],
+            [
+              1,
+              1,
+              13
+            ]
+          ]
+        },
+        "raw_pcen": {
+          "n_samples": 45,
+          "n_classes": 3,
+          "n_splits": 5,
+          "classes": [
+            "alarm_danger",
+            "contact_food",
+            "song"
+          ],
+          "chance_acc": 0.3333,
+          "linear_acc": 0.5556,
+          "linear_macro_f1": 0.5562,
+          "mlp_acc": 0.4222,
+          "mlp_macro_f1": 0.427,
+          "silhouette": -0.0308,
+          "linear_confusion_matrix": [
+            [
+              10,
+              4,
+              1
+            ],
+            [
+              4,
+              8,
+              3
+            ],
+            [
+              2,
+              6,
+              7
+            ]
+          ]
+        }
+      },
+      "blutit": {
+        "german": "Blaumeise",
+        "scientific": "Cyanistes caeruleus",
+        "wave_token_v2": {
+          "n_samples": 45,
+          "n_classes": 3,
+          "n_splits": 5,
+          "classes": [
+            "alarm_danger",
+            "contact_food",
+            "song"
+          ],
+          "chance_acc": 0.3333,
+          "linear_acc": 0.2889,
+          "linear_macro_f1": 0.2934,
+          "mlp_acc": 0.3556,
+          "mlp_macro_f1": 0.3538,
+          "silhouette": -0.0306,
+          "linear_confusion_matrix": [
+            [
+              4,
+              8,
+              3
+            ],
+            [
+              8,
+              3,
+              4
+            ],
+            [
+              4,
+              5,
+              6
+            ]
+          ]
+        },
+        "raw_pcen": {
+          "n_samples": 45,
+          "n_classes": 3,
+          "n_splits": 5,
+          "classes": [
+            "alarm_danger",
+            "contact_food",
+            "song"
+          ],
+          "chance_acc": 0.3333,
+          "linear_acc": 0.2222,
+          "linear_macro_f1": 0.2266,
+          "mlp_acc": 0.3111,
+          "mlp_macro_f1": 0.2999,
+          "silhouette": -0.0662,
+          "linear_confusion_matrix": [
+            [
+              4,
+              10,
+              1
+            ],
+            [
+              8,
+              3,
+              4
+            ],
+            [
+              6,
+              6,
+              3
+            ]
+          ]
+        }
+      },
+      "eurrob1": {
+        "german": "Rotkehlchen",
+        "scientific": "Erithacus rubecula",
+        "wave_token_v2": {
+          "n_samples": 43,
+          "n_classes": 3,
+          "n_splits": 5,
+          "classes": [
+            "alarm_danger",
+            "contact_food",
+            "song"
+          ],
+          "chance_acc": 0.3488,
+          "linear_acc": 0.4884,
+          "linear_macro_f1": 0.4825,
+          "mlp_acc": 0.4419,
+          "mlp_macro_f1": 0.4337,
+          "silhouette": 0.0707,
+          "linear_confusion_matrix": [
+            [
+              3,
+              8,
+              4
+            ],
+            [
+              6,
+              7,
+              0
+            ],
+            [
+              4,
+              0,
+              11
+            ]
+          ]
+        },
+        "raw_pcen": {
+          "n_samples": 43,
+          "n_classes": 3,
+          "n_splits": 5,
+          "classes": [
+            "alarm_danger",
+            "contact_food",
+            "song"
+          ],
+          "chance_acc": 0.3488,
+          "linear_acc": 0.4884,
+          "linear_macro_f1": 0.4904,
+          "mlp_acc": 0.5349,
+          "mlp_macro_f1": 0.5424,
+          "silhouette": -0.0386,
+          "linear_confusion_matrix": [
+            [
+              5,
+              7,
+              3
+            ],
+            [
+              8,
+              5,
+              0
+            ],
+            [
+              4,
+              0,
+              11
+            ]
+          ]
+        }
+      },
+      "eurbla": {
+        "german": "Amsel",
+        "scientific": "Turdus merula",
+        "wave_token_v2": {
+          "n_samples": 45,
+          "n_classes": 3,
+          "n_splits": 5,
+          "classes": [
+            "alarm_danger",
+            "contact_food",
+            "song"
+          ],
+          "chance_acc": 0.3333,
+          "linear_acc": 0.5778,
+          "linear_macro_f1": 0.5792,
+          "mlp_acc": 0.6,
+          "mlp_macro_f1": 0.5927,
+          "silhouette": 0.0894,
+          "linear_confusion_matrix": [
+            [
+              7,
+              6,
+              2
+            ],
+            [
+              7,
+              7,
+              1
+            ],
+            [
+              3,
+              0,
+              12
+            ]
+          ]
+        },
+        "raw_pcen": {
+          "n_samples": 45,
+          "n_classes": 3,
+          "n_splits": 5,
+          "classes": [
+            "alarm_danger",
+            "contact_food",
+            "song"
+          ],
+          "chance_acc": 0.3333,
+          "linear_acc": 0.2889,
+          "linear_macro_f1": 0.2949,
+          "mlp_acc": 0.3111,
+          "mlp_macro_f1": 0.316,
+          "silhouette": -0.0453,
+          "linear_confusion_matrix": [
+            [
+              4,
+              5,
+              6
+            ],
+            [
+              8,
+              6,
+              1
+            ],
+            [
+              10,
+              2,
+              3
+            ]
+          ]
+        }
+      },
+      "houspa": {
+        "german": "Haussperling",
+        "scientific": "Passer domesticus",
+        "wave_token_v2": {
+          "n_samples": 45,
+          "n_classes": 3,
+          "n_splits": 5,
+          "classes": [
+            "alarm_danger",
+            "contact_food",
+            "song"
+          ],
+          "chance_acc": 0.3333,
+          "linear_acc": 0.4444,
+          "linear_macro_f1": 0.4532,
+          "mlp_acc": 0.3778,
+          "mlp_macro_f1": 0.3676,
+          "silhouette": -0.0377,
+          "linear_confusion_matrix": [
+            [
+              9,
+              4,
+              2
+            ],
+            [
+              4,
+              5,
+              6
+            ],
+            [
+              0,
+              9,
+              6
+            ]
+          ]
+        },
+        "raw_pcen": {
+          "n_samples": 45,
+          "n_classes": 3,
+          "n_splits": 5,
+          "classes": [
+            "alarm_danger",
+            "contact_food",
+            "song"
+          ],
+          "chance_acc": 0.3333,
+          "linear_acc": 0.4667,
+          "linear_macro_f1": 0.4579,
+          "mlp_acc": 0.3778,
+          "mlp_macro_f1": 0.3682,
+          "silhouette": -0.0333,
+          "linear_confusion_matrix": [
+            [
+              9,
+              4,
+              2
+            ],
+            [
+              7,
+              4,
+              4
+            ],
+            [
+              4,
+              3,
+              8
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "gate1_invariance_check": {
+    "description": "Gate 1 tests whether frozen representations leak recording-location / recordist background (German winter wind, traffic, mic response). Lower excess-above-chance on location/recordist probes = stronger background invariance!",
+    "within_species_location_excess_above_chance": {
+      "wave_token_v2_13d_mean": -0.2523,
+      "raw_pcen_64d_mean": -0.1379
+    },
+    "within_species_recordist_excess_above_chance": {
+      "wave_token_v2_13d_mean": -0.0827,
+      "raw_pcen_64d_mean": 0.0478
+    },
+    "pooled_de_dach_vs_other_eu_event_probe": {
+      "wave_token_v2_13d": {
+        "n_samples": 4998,
+        "n_classes": 2,
+        "n_splits": 5,
+        "classes": [
+          "DE_DACH",
+          "Other_EU"
+        ],
+        "chance_acc": 0.7627,
+        "linear_acc": 0.5058,
+        "linear_macro_f1": 0.4773,
+        "mlp_acc": 0.7393,
+        "mlp_macro_f1": 0.4687,
+        "silhouette": 0.0027,
+        "linear_confusion_matrix": [
+          [
+            1848,
+            1964
+          ],
+          [
+            506,
+            680
+          ]
+        ]
+      },
+      "raw_pcen_64d": {
+        "n_samples": 4998,
+        "n_classes": 2,
+        "n_splits": 5,
+        "classes": [
+          "DE_DACH",
+          "Other_EU"
+        ],
+        "chance_acc": 0.7627,
+        "linear_acc": 0.5594,
+        "linear_macro_f1": 0.5258,
+        "mlp_acc": 0.6901,
+        "mlp_macro_f1": 0.528,
+        "silhouette": -0.0165,
+        "linear_confusion_matrix": [
+          [
+            2063,
+            1749
+          ],
+          [
+            453,
+            733
+          ]
+        ]
+      }
+    },
+    "pooled_top_recordists_event_probe": {
+      "n_recordists": 21,
+      "wave_token_v2_13d": {
+        "n_samples": 3070,
+        "n_classes": 21,
+        "n_splits": 3,
+        "classes": [
+          "Beatrix Saadi-Varchmin",
+          "Buhl Johannes",
+          "Cedric Mroczko",
+          "Dominique Guillerme",
+          "Jerome Fischer",
+          "Johannes Dag Mayer",
+          "Johannes Worona",
+          "Joost van Bruggen",
+          "Jorge Leitão",
+          "Louis A. Hansen",
+          "Manuel Tacke",
+          "Micha Luhn",
+          "Nelson Conceição",
+          "Olivier SWIFT",
+          "Seynaeve Adriaan",
+          "Stanislas Wroza",
+          "Sven Kransel",
+          "Timo Schnabel",
+          "Volker Arnold",
+          "brickegickel",
+          "johannes buhl"
+        ],
+        "chance_acc": 0.1147,
+        "linear_acc": 0.0423,
+        "linear_macro_f1": 0.0396,
+        "mlp_acc": 0.1072,
+        "mlp_macro_f1": 0.0566,
+        "silhouette": -0.1544,
+        "linear_confusion_matrix": [
+          [
+            4,
+            0,
+            11,
+            5,
+            2,
+            0,
+            5,
+            11,
+            3,
+            2,
+            5,
+            6,
+            13,
+            6,
+            17,
+            1,
+            7,
+            9,
+            8,
+            5,
+            0
+          ],
+          [
+            4,
+            5,
+            14,
+            14,
+            8,
+            8,
+            12,
+            32,
+            2,
+            9,
+            8,
+            11,
+            10,
+            4,
+            12,
+            9,
+            8,
+            4,
+            11,
+            3,
+            1
+          ],
+          [
+            1,
+            2,
+            7,
+            4,
+            0,
+            5,
+            1,
+            4,
+            3,
+            2,
+            2,
+            4,
+            11,
+            1,
+            4,
+            3,
+            2,
+            2,
+            12,
+            1,
+            1
+          ],
+          [
+            5,
+            2,
+            1,
+            2,
+            3,
+            2,
+            5,
+            10,
+            0,
+            3,
+            0,
+            6,
+            11,
+            3,
+            7,
+            1,
+            4,
+            1,
+            6,
+            0,
+            0
+          ],
+          [
+            5,
+            7,
+            5,
+            7,
+            5,
+            1,
+            7,
+            21,
+            5,
+            3,
+            6,
+            16,
+            14,
+            17,
+            18,
+            12,
+            12,
+            7,
+            14,
+            10,
+            0
+          ],
+          [
+            7,
+            11,
+            24,
+            22,
+            3,
+            15,
+            16,
+            48,
+            0,
+            6,
+            13,
+            14,
+            16,
+            9,
+            22,
+            13,
+            19,
+            12,
+            10,
+            11,
+            0
+          ],
+          [
+            2,
+            2,
+            2,
+            6,
+            0,
+            2,
+            0,
+            1,
+            4,
+            1,
+            6,
+            3,
+            7,
+            4,
+            6,
+            1,
+            7,
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            2,
+            4,
+            10,
+            1,
+            2,
+            1,
+            4,
+            0,
+            2,
+            3,
+            2,
+            6,
+            4,
+            4,
+            2,
+            0,
+            0,
+            15,
+            2,
+            2
+          ],
+          [
+            18,
+            4,
+            15,
+            10,
+            6,
+            5,
+            11,
+            19,
+            7,
+            17,
+            16,
+            12,
+            27,
+            15,
+            22,
+            17,
+            24,
+            13,
+            24,
+            6,
+            0
+          ],
+          [
+            5,
+            8,
+            11,
+            12,
+            1,
+            3,
+            11,
+            17,
+            6,
+            10,
+            7,
+            3,
+            36,
+            7,
+            31,
+            9,
+            8,
+            5,
+            12,
+            11,
+            0
+          ],
+          [
+            4,
+            2,
+            4,
+            3,
+            1,
+            2,
+            3,
+            7,
+            5,
+            1,
+            7,
+            7,
+            5,
+            4,
+            2,
+            3,
+            2,
+            3,
+            6,
+            1,
+            0
+          ],
+          [
+            4,
+            4,
+            1,
+            10,
+            0,
+            1,
+            1,
+            7,
+            2,
+            3,
+            6,
+            3,
+            5,
+            6,
+            7,
+            1,
+            1,
+            3,
+            4,
+            3,
+            0
+          ],
+          [
+            0,
+            3,
+            9,
+            6,
+            0,
+            1,
+            4,
+            5,
+            1,
+            7,
+            2,
+            2,
+            3,
+            0,
+            16,
+            4,
+            5,
+            6,
+            0,
+            0,
+            0
+          ],
+          [
+            9,
+            1,
+            8,
+            5,
+            3,
+            2,
+            5,
+            6,
+            2,
+            4,
+            3,
+            4,
+            8,
+            4,
+            3,
+            2,
+            4,
+            4,
+            17,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            4,
+            1,
+            0,
+            8,
+            1,
+            0,
+            4,
+            0,
+            0,
+            5,
+            0,
+            0,
+            0,
+            2,
+            0
+          ],
+          [
+            3,
+            4,
+            7,
+            15,
+            2,
+            2,
+            13,
+            19,
+            6,
+            15,
+            5,
+            8,
+            16,
+            3,
+            28,
+            19,
+            16,
+            7,
+            10,
+            5,
+            2
+          ],
+          [
+            0,
+            0,
+            5,
+            3,
+            1,
+            0,
+            7,
+            2,
+            3,
+            1,
+            3,
+            6,
+            7,
+            3,
+            7,
+            1,
+            1,
+            4,
+            8,
+            3,
+            0
+          ],
+          [
+            17,
+            8,
+            14,
+            22,
+            9,
+            10,
+            31,
+            23,
+            5,
+            7,
+            19,
+            31,
+            22,
+            21,
+            25,
+            8,
+            22,
+            22,
+            12,
+            7,
+            1
+          ],
+          [
+            2,
+            1,
+            10,
+            2,
+            1,
+            0,
+            5,
+            9,
+            2,
+            3,
+            7,
+            9,
+            4,
+            7,
+            12,
+            3,
+            3,
+            4,
+            7,
+            5,
+            0
+          ],
+          [
+            8,
+            3,
+            13,
+            7,
+            1,
+            5,
+            1,
+            8,
+            0,
+            9,
+            5,
+            12,
+            3,
+            3,
+            13,
+            1,
+            3,
+            1,
+            13,
+            2,
+            0
+          ],
+          [
+            7,
+            8,
+            30,
+            24,
+            8,
+            10,
+            22,
+            51,
+            14,
+            14,
+            11,
+            21,
+            38,
+            6,
+            31,
+            12,
+            20,
+            6,
+            11,
+            5,
+            3
+          ]
+        ]
+      },
+      "raw_pcen_64d": {
+        "n_samples": 3070,
+        "n_classes": 21,
+        "n_splits": 3,
+        "classes": [
+          "Beatrix Saadi-Varchmin",
+          "Buhl Johannes",
+          "Cedric Mroczko",
+          "Dominique Guillerme",
+          "Jerome Fischer",
+          "Johannes Dag Mayer",
+          "Johannes Worona",
+          "Joost van Bruggen",
+          "Jorge Leitão",
+          "Louis A. Hansen",
+          "Manuel Tacke",
+          "Micha Luhn",
+          "Nelson Conceição",
+          "Olivier SWIFT",
+          "Seynaeve Adriaan",
+          "Stanislas Wroza",
+          "Sven Kransel",
+          "Timo Schnabel",
+          "Volker Arnold",
+          "brickegickel",
+          "johannes buhl"
+        ],
+        "chance_acc": 0.1147,
+        "linear_acc": 0.1257,
+        "linear_macro_f1": 0.0859,
+        "mlp_acc": 0.1541,
+        "mlp_macro_f1": 0.0906,
+        "silhouette": -0.2903,
+        "linear_confusion_matrix": [
+          [
+            9,
+            7,
+            8,
+            1,
+            4,
+            3,
+            5,
+            4,
+            8,
+            9,
+            5,
+            4,
+            2,
+            2,
+            7,
+            6,
+            7,
+            2,
+            7,
+            13,
+            7
+          ],
+          [
+            5,
+            23,
+            9,
+            8,
+            8,
+            8,
+            1,
+            6,
+            11,
+            5,
+            9,
+            3,
+            11,
+            5,
+            6,
+            28,
+            11,
+            1,
+            19,
+            4,
+            8
+          ],
+          [
+            4,
+            6,
+            4,
+            3,
+            1,
+            1,
+            7,
+            0,
+            2,
+            6,
+            5,
+            0,
+            13,
+            3,
+            1,
+            2,
+            7,
+            0,
+            1,
+            5,
+            1
+          ],
+          [
+            0,
+            1,
+            3,
+            0,
+            1,
+            8,
+            4,
+            1,
+            1,
+            3,
+            8,
+            1,
+            15,
+            5,
+            3,
+            1,
+            11,
+            0,
+            0,
+            6,
+            0
+          ],
+          [
+            12,
+            20,
+            6,
+            9,
+            3,
+            3,
+            5,
+            1,
+            1,
+            11,
+            8,
+            9,
+            6,
+            8,
+            4,
+            8,
+            6,
+            21,
+            25,
+            14,
+            12
+          ],
+          [
+            13,
+            20,
+            10,
+            10,
+            3,
+            17,
+            9,
+            3,
+            26,
+            11,
+            36,
+            11,
+            22,
+            17,
+            21,
+            13,
+            13,
+            0,
+            0,
+            17,
+            19
+          ],
+          [
+            3,
+            2,
+            4,
+            2,
+            2,
+            2,
+            5,
+            2,
+            2,
+            3,
+            3,
+            5,
+            4,
+            1,
+            3,
+            0,
+            7,
+            1,
+            0,
+            5,
+            0
+          ],
+          [
+            1,
+            5,
+            2,
+            4,
+            0,
+            3,
+            1,
+            3,
+            2,
+            2,
+            14,
+            1,
+            2,
+            4,
+            1,
+            2,
+            0,
+            20,
+            0,
+            2,
+            2
+          ],
+          [
+            18,
+            12,
+            18,
+            19,
+            11,
+            14,
+            9,
+            7,
+            17,
+            12,
+            20,
+            16,
+            10,
+            17,
+            11,
+            15,
+            24,
+            1,
+            3,
+            25,
+            9
+          ],
+          [
+            7,
+            5,
+            17,
+            9,
+            14,
+            19,
+            7,
+            0,
+            18,
+            6,
+            9,
+            6,
+            19,
+            10,
+            5,
+            10,
+            13,
+            23,
+            0,
+            12,
+            4
+          ],
+          [
+            0,
+            8,
+            2,
+            5,
+            4,
+            4,
+            7,
+            0,
+            2,
+            4,
+            7,
+            1,
+            10,
+            1,
+            4,
+            0,
+            10,
+            0,
+            0,
+            3,
+            0
+          ],
+          [
+            8,
+            2,
+            2,
+            3,
+            14,
+            3,
+            1,
+            1,
+            6,
+            4,
+            0,
+            3,
+            2,
+            7,
+            2,
+            1,
+            4,
+            0,
+            1,
+            6,
+            2
+          ],
+          [
+            2,
+            8,
+            4,
+            4,
+            1,
+            0,
+            3,
+            1,
+            2,
+            1,
+            2,
+            1,
+            15,
+            5,
+            6,
+            5,
+            8,
+            0,
+            0,
+            0,
+            6
+          ],
+          [
+            6,
+            2,
+            2,
+            5,
+            3,
+            8,
+            7,
+            5,
+            5,
+            7,
+            3,
+            5,
+            14,
+            3,
+            1,
+            3,
+            9,
+            3,
+            0,
+            3,
+            2
+          ],
+          [
+            0,
+            3,
+            1,
+            0,
+            0,
+            2,
+            2,
+            0,
+            0,
+            2,
+            1,
+            0,
+            6,
+            0,
+            3,
+            0,
+            5,
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            7,
+            18,
+            6,
+            5,
+            18,
+            13,
+            8,
+            4,
+            4,
+            7,
+            3,
+            6,
+            18,
+            4,
+            15,
+            22,
+            10,
+            2,
+            11,
+            6,
+            18
+          ],
+          [
+            1,
+            4,
+            1,
+            2,
+            2,
+            5,
+            4,
+            1,
+            2,
+            4,
+            7,
+            0,
+            12,
+            2,
+            4,
+            2,
+            9,
+            0,
+            0,
+            2,
+            1
+          ],
+          [
+            5,
+            3,
+            0,
+            0,
+            32,
+            0,
+            0,
+            0,
+            1,
+            8,
+            0,
+            4,
+            0,
+            4,
+            1,
+            5,
+            0,
+            206,
+            56,
+            5,
+            6
+          ],
+          [
+            3,
+            8,
+            0,
+            0,
+            22,
+            0,
+            0,
+            0,
+            0,
+            5,
+            0,
+            0,
+            2,
+            0,
+            0,
+            7,
+            0,
+            35,
+            6,
+            0,
+            8
+          ],
+          [
+            16,
+            1,
+            5,
+            8,
+            11,
+            7,
+            4,
+            1,
+            15,
+            7,
+            3,
+            5,
+            2,
+            3,
+            5,
+            5,
+            4,
+            1,
+            0,
+            3,
+            5
+          ],
+          [
+            17,
+            18,
+            14,
+            10,
+            12,
+            14,
+            11,
+            9,
+            17,
+            13,
+            7,
+            11,
+            39,
+            12,
+            15,
+            34,
+            29,
+            14,
+            22,
+            12,
+            22
+          ]
+        ]
+      }
+    },
+    "within_species_location_detail": {
+      "gretit1": {
+        "wave_token_v2_13d": {
+          "n_samples": 1011,
+          "n_classes": 4,
+          "n_splits": 3,
+          "classes": [
+            "DE_North",
+            "DE_South",
+            "East_EU",
+            "West_EU"
+          ],
+          "chance_acc": 0.6281,
+          "linear_acc": 0.272,
+          "linear_macro_f1": 0.2209,
+          "mlp_acc": 0.5074,
+          "mlp_macro_f1": 0.2117,
+          "silhouette": -0.069,
+          "linear_confusion_matrix": [
+            [
+              45,
+              61,
+              54,
+              56
+            ],
+            [
+              155,
+              181,
+              147,
+              152
+            ],
+            [
+              14,
+              12,
+              39,
+              23
+            ],
+            [
+              14,
+              18,
+              30,
+              10
+            ]
+          ]
+        },
+        "raw_pcen_64d": {
+          "n_samples": 1011,
+          "n_classes": 4,
+          "n_splits": 3,
+          "classes": [
+            "DE_North",
+            "DE_South",
+            "East_EU",
+            "West_EU"
+          ],
+          "chance_acc": 0.6281,
+          "linear_acc": 0.3877,
+          "linear_macro_f1": 0.2911,
+          "mlp_acc": 0.4995,
+          "mlp_macro_f1": 0.2881,
+          "silhouette": -0.0978,
+          "linear_confusion_matrix": [
+            [
+              97,
+              76,
+              19,
+              24
+            ],
+            [
+              158,
+              263,
+              134,
+              80
+            ],
+            [
+              11,
+              38,
+              16,
+              23
+            ],
+            [
+              13,
+              24,
+              19,
+              16
+            ]
+          ]
+        }
+      },
+      "blutit": {
+        "wave_token_v2_13d": {
+          "n_samples": 958,
+          "n_classes": 3,
+          "n_splits": 4,
+          "classes": [
+            "DE_North",
+            "DE_South",
+            "West_EU"
+          ],
+          "chance_acc": 0.5992,
+          "linear_acc": 0.3392,
+          "linear_macro_f1": 0.3279,
+          "mlp_acc": 0.4885,
+          "mlp_macro_f1": 0.3502,
+          "silhouette": -0.0533,
+          "linear_confusion_matrix": [
+            [
+              127,
+              60,
+              53
+            ],
+            [
+              239,
+              145,
+              190
+            ],
+            [
+              39,
+              52,
+              53
+            ]
+          ]
+        },
+        "raw_pcen_64d": {
+          "n_samples": 958,
+          "n_classes": 3,
+          "n_splits": 4,
+          "classes": [
+            "DE_North",
+            "DE_South",
+            "West_EU"
+          ],
+          "chance_acc": 0.5992,
+          "linear_acc": 0.4165,
+          "linear_macro_f1": 0.3446,
+          "mlp_acc": 0.5073,
+          "mlp_macro_f1": 0.3702,
+          "silhouette": -0.0264,
+          "linear_confusion_matrix": [
+            [
+              77,
+              104,
+              59
+            ],
+            [
+              169,
+              290,
+              115
+            ],
+            [
+              63,
+              49,
+              32
+            ]
+          ]
+        }
+      },
+      "eurrob1": {
+        "wave_token_v2_13d": {
+          "n_samples": 915,
+          "n_classes": 4,
+          "n_splits": 2,
+          "classes": [
+            "DE_North",
+            "DE_South",
+            "East_EU",
+            "West_EU"
+          ],
+          "chance_acc": 0.5235,
+          "linear_acc": 0.2612,
+          "linear_macro_f1": 0.2226,
+          "mlp_acc": 0.4361,
+          "mlp_macro_f1": 0.2861,
+          "silhouette": -0.0476,
+          "linear_confusion_matrix": [
+            [
+              65,
+              76,
+              42,
+              57
+            ],
+            [
+              120,
+              127,
+              136,
+              96
+            ],
+            [
+              10,
+              11,
+              6,
+              15
+            ],
+            [
+              49,
+              35,
+              29,
+              41
+            ]
+          ]
+        },
+        "raw_pcen_64d": {
+          "n_samples": 915,
+          "n_classes": 4,
+          "n_splits": 2,
+          "classes": [
+            "DE_North",
+            "DE_South",
+            "East_EU",
+            "West_EU"
+          ],
+          "chance_acc": 0.5235,
+          "linear_acc": 0.2995,
+          "linear_macro_f1": 0.2383,
+          "mlp_acc": 0.4142,
+          "mlp_macro_f1": 0.2604,
+          "silhouette": -0.1201,
+          "linear_confusion_matrix": [
+            [
+              48,
+              102,
+              44,
+              46
+            ],
+            [
+              94,
+              173,
+              70,
+              142
+            ],
+            [
+              15,
+              15,
+              7,
+              5
+            ],
+            [
+              33,
+              62,
+              13,
+              46
+            ]
+          ]
+        }
+      },
+      "eurbla": {
+        "wave_token_v2_13d": {
+          "n_samples": 950,
+          "n_classes": 3,
+          "n_splits": 2,
+          "classes": [
+            "DE_North",
+            "DE_South",
+            "West_EU"
+          ],
+          "chance_acc": 0.5811,
+          "linear_acc": 0.3968,
+          "linear_macro_f1": 0.3298,
+          "mlp_acc": 0.4937,
+          "mlp_macro_f1": 0.3222,
+          "silhouette": -0.0471,
+          "linear_confusion_matrix": [
+            [
+              127,
+              108,
+              115
+            ],
+            [
+              175,
+              235,
+              142
+            ],
+            [
+              15,
+              18,
+              15
+            ]
+          ]
+        },
+        "raw_pcen_64d": {
+          "n_samples": 950,
+          "n_classes": 3,
+          "n_splits": 2,
+          "classes": [
+            "DE_North",
+            "DE_South",
+            "West_EU"
+          ],
+          "chance_acc": 0.5811,
+          "linear_acc": 0.5768,
+          "linear_macro_f1": 0.4347,
+          "mlp_acc": 0.6253,
+          "mlp_macro_f1": 0.4269,
+          "silhouette": -0.0137,
+          "linear_confusion_matrix": [
+            [
+              185,
+              134,
+              31
+            ],
+            [
+              131,
+              356,
+              65
+            ],
+            [
+              7,
+              34,
+              7
+            ]
+          ]
+        }
+      },
+      "houspa": {
+        "wave_token_v2_13d": {
+          "n_samples": 1000,
+          "n_classes": 4,
+          "n_splits": 3,
+          "classes": [
+            "DE_North",
+            "DE_South",
+            "East_EU",
+            "West_EU"
+          ],
+          "chance_acc": 0.402,
+          "linear_acc": 0.203,
+          "linear_macro_f1": 0.1961,
+          "mlp_acc": 0.326,
+          "mlp_macro_f1": 0.2393,
+          "silhouette": -0.0441,
+          "linear_confusion_matrix": [
+            [
+              60,
+              40,
+              46,
+              53
+            ],
+            [
+              83,
+              49,
+              122,
+              73
+            ],
+            [
+              17,
+              21,
+              22,
+              12
+            ],
+            [
+              132,
+              94,
+              104,
+              72
+            ]
+          ]
+        },
+        "raw_pcen_64d": {
+          "n_samples": 1000,
+          "n_classes": 4,
+          "n_splits": 3,
+          "classes": [
+            "DE_North",
+            "DE_South",
+            "East_EU",
+            "West_EU"
+          ],
+          "chance_acc": 0.402,
+          "linear_acc": 0.364,
+          "linear_macro_f1": 0.2935,
+          "mlp_acc": 0.374,
+          "mlp_macro_f1": 0.2539,
+          "silhouette": -0.0327,
+          "linear_confusion_matrix": [
+            [
+              34,
+              74,
+              13,
+              78
+            ],
+            [
+              51,
+              136,
+              32,
+              108
+            ],
+            [
+              5,
+              19,
+              10,
+              38
+            ],
+            [
+              79,
+              87,
+              52,
+              184
+            ]
+          ]
+        }
+      }
+    },
+    "within_species_recordist_detail": {
+      "gretit1": {
+        "wave_token_v2_13d": {
+          "n_samples": 551,
+          "n_classes": 8,
+          "n_splits": 2,
+          "classes": [
+            "Beatrix Saadi-Varchmin",
+            "Buhl Johannes",
+            "Hemprich,M.",
+            "Jerome Fischer",
+            "Jorge Leitão",
+            "Manuel Tacke",
+            "Timo Schnabel",
+            "johannes buhl"
+          ],
+          "chance_acc": 0.2178,
+          "linear_acc": 0.1325,
+          "linear_macro_f1": 0.1206,
+          "mlp_acc": 0.1615,
+          "mlp_macro_f1": 0.1228,
+          "silhouette": -0.1081,
+          "linear_confusion_matrix": [
+            [
+              0,
+              7,
+              13,
+              5,
+              4,
+              3,
+              10,
+              6
+            ],
+            [
+              10,
+              1,
+              7,
+              9,
+              13,
+              7,
+              4,
+              20
+            ],
+            [
+              12,
+              1,
+              3,
+              0,
+              8,
+              13,
+              8,
+              3
+            ],
+            [
+              13,
+              14,
+              12,
+              26,
+              7,
+              18,
+              21,
+              9
+            ],
+            [
+              12,
+              10,
+              22,
+              10,
+              3,
+              15,
+              15,
+              9
+            ],
+            [
+              6,
+              3,
+              9,
+              8,
+              3,
+              9,
+              3,
+              7
+            ],
+            [
+              10,
+              3,
+              6,
+              6,
+              3,
+              0,
+              14,
+              6
+            ],
+            [
+              6,
+              10,
+              4,
+              9,
+              5,
+              18,
+              3,
+              17
+            ]
+          ]
+        },
+        "raw_pcen_64d": {
+          "n_samples": 551,
+          "n_classes": 8,
+          "n_splits": 2,
+          "classes": [
+            "Beatrix Saadi-Varchmin",
+            "Buhl Johannes",
+            "Hemprich,M.",
+            "Jerome Fischer",
+            "Jorge Leitão",
+            "Manuel Tacke",
+            "Timo Schnabel",
+            "johannes buhl"
+          ],
+          "chance_acc": 0.2178,
+          "linear_acc": 0.2722,
+          "linear_macro_f1": 0.2914,
+          "mlp_acc": 0.2613,
+          "mlp_macro_f1": 0.277,
+          "silhouette": -0.0733,
+          "linear_confusion_matrix": [
+            [
+              12,
+              5,
+              5,
+              7,
+              12,
+              0,
+              2,
+              5
+            ],
+            [
+              5,
+              19,
+              1,
+              3,
+              10,
+              11,
+              0,
+              22
+            ],
+            [
+              9,
+              0,
+              7,
+              8,
+              6,
+              12,
+              0,
+              6
+            ],
+            [
+              20,
+              5,
+              3,
+              15,
+              27,
+              10,
+              14,
+              26
+            ],
+            [
+              19,
+              10,
+              6,
+              14,
+              17,
+              5,
+              0,
+              25
+            ],
+            [
+              3,
+              0,
+              6,
+              11,
+              6,
+              12,
+              0,
+              10
+            ],
+            [
+              3,
+              0,
+              1,
+              0,
+              0,
+              0,
+              44,
+              0
+            ],
+            [
+              6,
+              4,
+              8,
+              7,
+              19,
+              4,
+              0,
+              24
+            ]
+          ]
+        }
+      },
+      "blutit": {
+        "wave_token_v2_13d": {
+          "n_samples": 610,
+          "n_classes": 7,
+          "n_splits": 2,
+          "classes": [
+            "Buhl Johannes",
+            "Dominique Guillerme",
+            "Jerome Fischer",
+            "Jorge Leitão",
+            "Louis A. Hansen",
+            "Stanislas Wroza",
+            "johannes buhl"
+          ],
+          "chance_acc": 0.2787,
+          "linear_acc": 0.1541,
+          "linear_macro_f1": 0.1399,
+          "mlp_acc": 0.2115,
+          "mlp_macro_f1": 0.1479,
+          "silhouette": -0.1107,
+          "linear_confusion_matrix": [
+            [
+              9,
+              7,
+              25,
+              23,
+              4,
+              19,
+              7
+            ],
+            [
+              4,
+              6,
+              12,
+              16,
+              3,
+              5,
+              2
+            ],
+            [
+              8,
+              10,
+              10,
+              8,
+              5,
+              6,
+              1
+            ],
+            [
+              3,
+              12,
+              10,
+              1,
+              9,
+              11,
+              2
+            ],
+            [
+              13,
+              10,
+              24,
+              23,
+              32,
+              27,
+              12
+            ],
+            [
+              7,
+              10,
+              6,
+              9,
+              14,
+              13,
+              2
+            ],
+            [
+              17,
+              36,
+              31,
+              12,
+              17,
+              34,
+              23
+            ]
+          ]
+        },
+        "raw_pcen_64d": {
+          "n_samples": 610,
+          "n_classes": 7,
+          "n_splits": 2,
+          "classes": [
+            "Buhl Johannes",
+            "Dominique Guillerme",
+            "Jerome Fischer",
+            "Jorge Leitão",
+            "Louis A. Hansen",
+            "Stanislas Wroza",
+            "johannes buhl"
+          ],
+          "chance_acc": 0.2787,
+          "linear_acc": 0.1607,
+          "linear_macro_f1": 0.1295,
+          "mlp_acc": 0.2,
+          "mlp_macro_f1": 0.1474,
+          "silhouette": -0.1052,
+          "linear_confusion_matrix": [
+            [
+              18,
+              15,
+              1,
+              7,
+              20,
+              20,
+              13
+            ],
+            [
+              7,
+              8,
+              1,
+              4,
+              14,
+              2,
+              12
+            ],
+            [
+              7,
+              3,
+              0,
+              0,
+              16,
+              19,
+              3
+            ],
+            [
+              11,
+              7,
+              0,
+              0,
+              17,
+              6,
+              7
+            ],
+            [
+              17,
+              13,
+              25,
+              13,
+              37,
+              12,
+              24
+            ],
+            [
+              16,
+              2,
+              2,
+              3,
+              8,
+              21,
+              9
+            ],
+            [
+              28,
+              29,
+              2,
+              13,
+              52,
+              32,
+              14
+            ]
+          ]
+        }
+      },
+      "eurrob1": {
+        "wave_token_v2_13d": {
+          "n_samples": 477,
+          "n_classes": 8,
+          "n_splits": 2,
+          "classes": [
+            "Johannes Dag Mayer",
+            "Jorge Leitão",
+            "Micha Luhn",
+            "Penegal",
+            "Pere Josa",
+            "Sonnenburg",
+            "Timo Schnabel",
+            "W. Agster"
+          ],
+          "chance_acc": 0.2579,
+          "linear_acc": 0.1279,
+          "linear_macro_f1": 0.1232,
+          "mlp_acc": 0.153,
+          "mlp_macro_f1": 0.1408,
+          "silhouette": -0.1504,
+          "linear_confusion_matrix": [
+            [
+              9,
+              13,
+              17,
+              20,
+              13,
+              17,
+              21,
+              13
+            ],
+            [
+              3,
+              6,
+              10,
+              3,
+              10,
+              4,
+              4,
+              8
+            ],
+            [
+              5,
+              3,
+              1,
+              4,
+              10,
+              7,
+              7,
+              11
+            ],
+            [
+              11,
+              9,
+              6,
+              3,
+              4,
+              5,
+              3,
+              7
+            ],
+            [
+              3,
+              4,
+              6,
+              1,
+              13,
+              8,
+              5,
+              2
+            ],
+            [
+              6,
+              3,
+              15,
+              4,
+              10,
+              0,
+              1,
+              9
+            ],
+            [
+              9,
+              3,
+              10,
+              4,
+              16,
+              5,
+              13,
+              12
+            ],
+            [
+              8,
+              5,
+              8,
+              0,
+              2,
+              5,
+              4,
+              16
+            ]
+          ]
+        },
+        "raw_pcen_64d": {
+          "n_samples": 477,
+          "n_classes": 8,
+          "n_splits": 2,
+          "classes": [
+            "Johannes Dag Mayer",
+            "Jorge Leitão",
+            "Micha Luhn",
+            "Penegal",
+            "Pere Josa",
+            "Sonnenburg",
+            "Timo Schnabel",
+            "W. Agster"
+          ],
+          "chance_acc": 0.2579,
+          "linear_acc": 0.3103,
+          "linear_macro_f1": 0.2961,
+          "mlp_acc": 0.3082,
+          "mlp_macro_f1": 0.2734,
+          "silhouette": -0.0579,
+          "linear_confusion_matrix": [
+            [
+              17,
+              21,
+              30,
+              15,
+              14,
+              21,
+              0,
+              5
+            ],
+            [
+              16,
+              6,
+              4,
+              4,
+              6,
+              11,
+              0,
+              1
+            ],
+            [
+              13,
+              7,
+              4,
+              3,
+              3,
+              14,
+              0,
+              4
+            ],
+            [
+              17,
+              1,
+              3,
+              3,
+              22,
+              2,
+              0,
+              0
+            ],
+            [
+              9,
+              2,
+              1,
+              7,
+              18,
+              3,
+              0,
+              2
+            ],
+            [
+              9,
+              5,
+              5,
+              1,
+              2,
+              18,
+              0,
+              8
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              1,
+              3,
+              66,
+              0
+            ],
+            [
+              8,
+              3,
+              4,
+              0,
+              7,
+              10,
+              0,
+              16
+            ]
+          ]
+        }
+      },
+      "eurbla": {
+        "wave_token_v2_13d": {
+          "n_samples": 449,
+          "n_classes": 4,
+          "n_splits": 2,
+          "classes": [
+            "Johannes Dag Mayer",
+            "Stanislas Wroza",
+            "Sven Kransel",
+            "Timo Schnabel"
+          ],
+          "chance_acc": 0.3742,
+          "linear_acc": 0.3007,
+          "linear_macro_f1": 0.2778,
+          "mlp_acc": 0.3786,
+          "mlp_macro_f1": 0.305,
+          "silhouette": -0.0428,
+          "linear_confusion_matrix": [
+            [
+              63,
+              29,
+              53,
+              23
+            ],
+            [
+              24,
+              15,
+              36,
+              21
+            ],
+            [
+              9,
+              12,
+              17,
+              3
+            ],
+            [
+              46,
+              26,
+              32,
+              40
+            ]
+          ]
+        },
+        "raw_pcen_64d": {
+          "n_samples": 449,
+          "n_classes": 4,
+          "n_splits": 2,
+          "classes": [
+            "Johannes Dag Mayer",
+            "Stanislas Wroza",
+            "Sven Kransel",
+            "Timo Schnabel"
+          ],
+          "chance_acc": 0.3742,
+          "linear_acc": 0.5835,
+          "linear_macro_f1": 0.4694,
+          "mlp_acc": 0.6192,
+          "mlp_macro_f1": 0.4623,
+          "silhouette": 0.0623,
+          "linear_confusion_matrix": [
+            [
+              115,
+              42,
+              11,
+              0
+            ],
+            [
+              61,
+              1,
+              10,
+              24
+            ],
+            [
+              14,
+              13,
+              14,
+              0
+            ],
+            [
+              7,
+              2,
+              3,
+              132
+            ]
+          ]
+        }
+      },
+      "houspa": {
+        "wave_token_v2_13d": {
+          "n_samples": 657,
+          "n_classes": 11,
+          "n_splits": 2,
+          "classes": [
+            "Cedric Mroczko",
+            "Jack Berteau",
+            "Johannes Worona",
+            "Joost van Bruggen",
+            "Jorge Leitão",
+            "Louis A. Hansen",
+            "Nelson Conceição",
+            "Olivier SWIFT",
+            "Timo Schnabel",
+            "brickegickel",
+            "johannes buhl"
+          ],
+          "chance_acc": 0.1461,
+          "linear_acc": 0.1461,
+          "linear_macro_f1": 0.1205,
+          "mlp_acc": 0.1309,
+          "mlp_macro_f1": 0.1047,
+          "silhouette": -0.1132,
+          "linear_confusion_matrix": [
+            [
+              1,
+              6,
+              4,
+              6,
+              15,
+              3,
+              3,
+              11,
+              6,
+              13,
+              4
+            ],
+            [
+              5,
+              2,
+              2,
+              1,
+              2,
+              7,
+              8,
+              2,
+              5,
+              6,
+              8
+            ],
+            [
+              3,
+              4,
+              0,
+              0,
+              1,
+              2,
+              5,
+              7,
+              1,
+              2,
+              7
+            ],
+            [
+              3,
+              1,
+              0,
+              1,
+              6,
+              1,
+              6,
+              5,
+              3,
+              5,
+              16
+            ],
+            [
+              4,
+              2,
+              4,
+              3,
+              31,
+              4,
+              5,
+              5,
+              8,
+              5,
+              1
+            ],
+            [
+              3,
+              6,
+              1,
+              2,
+              3,
+              3,
+              4,
+              10,
+              7,
+              8,
+              1
+            ],
+            [
+              7,
+              8,
+              4,
+              4,
+              17,
+              5,
+              12,
+              9,
+              2,
+              3,
+              3
+            ],
+            [
+              10,
+              5,
+              8,
+              1,
+              2,
+              8,
+              13,
+              11,
+              3,
+              4,
+              7
+            ],
+            [
+              7,
+              0,
+              3,
+              3,
+              4,
+              6,
+              2,
+              6,
+              8,
+              4,
+              5
+            ],
+            [
+              7,
+              6,
+              1,
+              3,
+              6,
+              7,
+              3,
+              8,
+              1,
+              4,
+              2
+            ],
+            [
+              6,
+              6,
+              6,
+              13,
+              7,
+              2,
+              16,
+              9,
+              5,
+              3,
+              23
+            ]
+          ]
+        },
+        "raw_pcen_64d": {
+          "n_samples": 657,
+          "n_classes": 11,
+          "n_splits": 2,
+          "classes": [
+            "Cedric Mroczko",
+            "Jack Berteau",
+            "Johannes Worona",
+            "Joost van Bruggen",
+            "Jorge Leitão",
+            "Louis A. Hansen",
+            "Nelson Conceição",
+            "Olivier SWIFT",
+            "Timo Schnabel",
+            "brickegickel",
+            "johannes buhl"
+          ],
+          "chance_acc": 0.1461,
+          "linear_acc": 0.1872,
+          "linear_macro_f1": 0.1748,
+          "mlp_acc": 0.1644,
+          "mlp_macro_f1": 0.1513,
+          "silhouette": -0.1256,
+          "linear_confusion_matrix": [
+            [
+              1,
+              17,
+              5,
+              0,
+              16,
+              6,
+              9,
+              12,
+              0,
+              2,
+              4
+            ],
+            [
+              8,
+              5,
+              1,
+              4,
+              3,
+              5,
+              6,
+              3,
+              0,
+              10,
+              3
+            ],
+            [
+              2,
+              7,
+              2,
+              3,
+              0,
+              3,
+              3,
+              8,
+              1,
+              3,
+              0
+            ],
+            [
+              6,
+              7,
+              6,
+              6,
+              5,
+              3,
+              5,
+              7,
+              0,
+              0,
+              2
+            ],
+            [
+              9,
+              7,
+              1,
+              10,
+              9,
+              1,
+              10,
+              19,
+              1,
+              3,
+              2
+            ],
+            [
+              1,
+              6,
+              3,
+              1,
+              1,
+              0,
+              3,
+              4,
+              0,
+              23,
+              6
+            ],
+            [
+              9,
+              10,
+              1,
+              8,
+              8,
+              1,
+              29,
+              6,
+              0,
+              0,
+              2
+            ],
+            [
+              3,
+              6,
+              7,
+              1,
+              12,
+              5,
+              15,
+              6,
+              4,
+              3,
+              10
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              1,
+              42,
+              0,
+              3
+            ],
+            [
+              3,
+              16,
+              5,
+              0,
+              1,
+              12,
+              0,
+              5,
+              0,
+              3,
+              3
+            ],
+            [
+              12,
+              6,
+              7,
+              6,
+              2,
+              3,
+              6,
+              9,
+              19,
+              6,
+              20
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "synthesized_wavs": {
+    "kohlmeise_contact_food.wav": {
+      "path": "<local>/projects\\ambracia-dolphin-acoustics\\hydro-analyse\\ergebnisse\\explorativ\\wave_v8_results\\birds_winter_de\\kohlmeise_contact_food.wav",
+      "species": "gretit1",
+      "meaning": "contact_food",
+      "description": "Parus major (Kohlmeise) friendly contact/food 'tink-tink' & gentle 'zi-zi-bae' foraging calls.",
+      "safe_for_gentle_playback": true,
+      "dur_s": 4.23,
+      "n_notes": 12,
+      "sample_tokens": [
+        "<TON|T_INIT|F09|D2|S2-2-2-1|R0_H2_B0|OV0>",
+        "<TON|T_INIT|F09|D2|S2-2-2-1|R0_H2_B0|OV0>",
+        "<TON|T_INIT|F09|D2|S2-2-2-1|R0_H2_B0|OV0>",
+        "<TON|T_INIT|F09|D2|S2-2-2-1|R0_H2_B0|OV0>",
+        "<TON|T_INIT|F09|D2|S2-2-2-1|R0_H2_B0|OV0>",
+        "<TON|T_INIT|F09|D2|S2-2-2-1|R0_H2_B0|OV0>"
+      ],
+      "roundtrip_decode": {
+        "n_events_detected": 24,
+        "predicted_species": "gretit1",
+        "predicted_species_german": "Kohlmeise",
+        "species_confidence": 0.9805,
+        "predicted_meaning": "song",
+        "meaning_confidence": 0.8019
+      }
+    },
+    "kohlmeise_alarm_vs_contact_demo.wav": {
+      "path": "<local>/projects\\ambracia-dolphin-acoustics\\hydro-analyse\\ergebnisse\\explorativ\\wave_v8_results\\birds_winter_de\\kohlmeise_alarm_vs_contact_demo.wav",
+      "species": "gretit1",
+      "meaning": "alarm_danger",
+      "description": "Parus major (Kohlmeise) 3-part contrast demo: [0-1.3s] friendly contact/food -> [2.0-3.9s] compositional 'ABC-D' mobbing alarm -> [4.6-6.0s] ~7.6 kHz aerial hawk 'seet' alarm. For human listening & decoder demo only!",
+      "safe_for_gentle_playback": false,
+      "dur_s": 6.26,
+      "n_notes": 14,
+      "sample_tokens": [
+        "<TON|T_INIT|F09|D2|S2-2-2-1|R0_H2_B0|OV0>",
+        "<TON|T_INIT|F09|D2|S2-2-2-1|R0_H2_B0|OV0>",
+        "<TON|T_INIT|F09|D2|S2-2-2-1|R0_H1_B0|OV0>",
+        "<TON|T_INIT|F09|D3|S2-2-2-1|R0_H2_B0|OV0>",
+        "<TON|T_INIT|F10|D2|S2-2-2-1|R0_H1_B0|OV0>",
+        "<TON|T_INIT|F09|D2|S2-2-2-1|R0_H1_B0|OV0>",
+        "<TON|T_INIT|F09|D2|S2-2-2-1|R0_H1_B0|OV0>",
+        "<PUL|T_INIT|F08|D3|S2-2-2-1|R_LO_P_B0|OV0>"
+      ],
+      "roundtrip_decode": {
+        "n_events_detected": 24,
+        "predicted_species": "gretit1",
+        "predicted_species_german": "Kohlmeise",
+        "species_confidence": 0.4794,
+        "predicted_meaning": "contact_food",
+        "meaning_confidence": 0.8122
+      }
+    },
+    "blaumeise_contact_and_song.wav": {
+      "path": "<local>/projects\\ambracia-dolphin-acoustics\\hydro-analyse\\ergebnisse\\explorativ\\wave_v8_results\\birds_winter_de\\blaumeise_contact_and_song.wav",
+      "species": "blutit",
+      "meaning": "song",
+      "description": "Cyanistes caeruleus (Blaumeise) high contact 'tsee-tsee-tsit' + silvery descending song trill.",
+      "safe_for_gentle_playback": true,
+      "dur_s": 4.359,
+      "n_notes": 25,
+      "sample_tokens": [
+        "<TON|T_INIT|F10|D2|S2-2-2-1|R0_H1_B0|OV0>",
+        "<TON|T_INIT|F10|D2|S2-2-2-1|R0_H1_B0|OV0>",
+        "<TON|T_INIT|F10|D2|S2-2-2-1|R0_H1_B0|OV0>",
+        "<TON|T_INIT|F10|D3|S2-2-2-1|R0_H1_B0|OV0>",
+        "<TON|T_INIT|F10|D3|S2-2-2-1|R0_H1_B0|OV0>",
+        "<TON|T_INIT|F09|D2|S2-2-2-1|R0_H1_B0|OV0>"
+      ],
+      "roundtrip_decode": {
+        "n_events_detected": 24,
+        "predicted_species": "eurrob1",
+        "predicted_species_german": "Rotkehlchen",
+        "species_confidence": 0.8225,
+        "predicted_meaning": "contact_food",
+        "meaning_confidence": 0.5836
+      }
+    },
+    "rotkehlchen_winter_song.wav": {
+      "path": "<local>/projects\\ambracia-dolphin-acoustics\\hydro-analyse\\ergebnisse\\explorativ\\wave_v8_results\\birds_winter_de\\rotkehlchen_winter_song.wav",
+      "species": "eurrob1",
+      "meaning": "song",
+      "description": "Erithacus rubecula (Rotkehlchen) cascading melancholic winter territorial song.",
+      "safe_for_gentle_playback": true,
+      "dur_s": 4.46,
+      "n_notes": 16,
+      "sample_tokens": [
+        "<TON|T_INIT|F10|D3|S2-2-2-1|R0_H1_B0|OV0>",
+        "<TON|T_INIT|F09|D3|S2-2-2-1|R0_H1_B0|OV0>",
+        "<TON|T_INIT|F08|D3|S2-2-2-1|R0_H1_B0|OV0>",
+        "<TON|T_INIT|F09|D3|S1-2-2-1|R0_H1_B0|OV0>",
+        "<TON|T_INIT|F09|D3|S2-2-2-1|R0_H1_B0|OV0>",
+        "<TON|T_INIT|F08|D3|S1-2-2-1|R0_H1_B0|OV0>"
+      ],
+      "roundtrip_decode": {
+        "n_events_detected": 24,
+        "predicted_species": "gretit1",
+        "predicted_species_german": "Kohlmeise",
+        "species_confidence": 0.7923,
+        "predicted_meaning": "alarm_danger",
+        "meaning_confidence": 0.4991
+      }
+    },
+    "rotkehlchen_alarm_tic_vs_tseee.wav": {
+      "path": "<local>/projects\\ambracia-dolphin-acoustics\\hydro-analyse\\ergebnisse\\explorativ\\wave_v8_results\\birds_winter_de\\rotkehlchen_alarm_tic_vs_tseee.wav",
+      "species": "eurrob1",
+      "meaning": "alarm_danger",
+      "description": "Erithacus rubecula (Rotkehlchen) ground 'tic-tic' alarm followed by ~7.8 kHz hawk 'tseee' alarm. Listening/decoder demo only.",
+      "safe_for_gentle_playback": false,
+      "dur_s": 3.89,
+      "n_notes": 9,
+      "sample_tokens": [
+        "<IMP|T_INIT|F09|D1|S1-2-2-1|R0_IMP_B0|OV0>",
+        "<IMP|T_INIT|F09|D1|S1-2-2-1|R0_IMP_B0|OV0>",
+        "<IMP|T_INIT|F09|D1|S1-2-2-1|R0_IMP_B0|OV0>",
+        "<IMP|T_INIT|F09|D1|S1-2-2-1|R0_IMP_B0|OV0>",
+        "<IMP|T_INIT|F09|D1|S1-2-2-1|R0_IMP_B0|OV0>",
+        "<IMP|T_INIT|F09|D1|S1-2-2-1|R0_IMP_B0|OV0>"
+      ],
+      "roundtrip_decode": {
+        "n_events_detected": 13,
+        "predicted_species": "eurbla",
+        "predicted_species_german": "Amsel",
+        "species_confidence": 0.8408,
+        "predicted_meaning": "song",
+        "meaning_confidence": 0.8752
+      }
+    },
+    "amsel_song_vs_alarm.wav": {
+      "path": "<local>/projects\\ambracia-dolphin-acoustics\\hydro-analyse\\ergebnisse\\explorativ\\wave_v8_results\\birds_winter_de\\amsel_song_vs_alarm.wav",
+      "species": "eurbla",
+      "meaning": "song",
+      "description": "Turdus merula (Amsel) mellow 2.1-3.5 kHz fluty song -> 'tix-tix' cat alarm -> 'sriee' aerial alarm.",
+      "safe_for_gentle_playback": false,
+      "dur_s": 4.62,
+      "n_notes": 11,
+      "sample_tokens": [
+        "<TON|T_INIT|F08|D4|S2-2-2-1|R0_H2_B0|OV0>",
+        "<TON|T_INIT|F08|D4|S2-2-2-1|R0_H2_B0|OV0>",
+        "<TON|T_INIT|F08|D4|S2-2-2-1|R0_H2_B0|OV0>",
+        "<TON|T_INIT|F08|D4|S2-2-2-1|R0_H2_B0|OV0>",
+        "<PUL|T_INIT|F09|D2|S1-2-2-1|R_MID_P_B0|OV0>",
+        "<PUL|T_INIT|F09|D2|S1-2-2-1|R_MID_P_B0|OV0>"
+      ],
+      "roundtrip_decode": {
+        "n_events_detected": 24,
+        "predicted_species": "houspa",
+        "predicted_species_german": "Haussperling",
+        "species_confidence": 0.9609,
+        "predicted_meaning": "song",
+        "meaning_confidence": 0.9235
+      }
+    },
+    "haussperling_feeder_recruitment.wav": {
+      "path": "<local>/projects\\ambracia-dolphin-acoustics\\hydro-analyse\\ergebnisse\\explorativ\\wave_v8_results\\birds_winter_de\\haussperling_feeder_recruitment.wav",
+      "species": "houspa",
+      "meaning": "contact_food",
+      "description": "Passer domesticus (Haussperling) harmonic feeder food-recruitment 'chirrup' contact calls.",
+      "safe_for_gentle_playback": true,
+      "dur_s": 3.095,
+      "n_notes": 7,
+      "sample_tokens": [
+        "<TON|T_INIT|F08|D3|S2-1-2-1|R0_H3P_B0|OV0>",
+        "<TON|T_INIT|F09|D3|S2-1-2-1|R0_H3P_B0|OV0>",
+        "<TON|T_INIT|F08|D3|S2-1-2-1|R0_H3P_B0|OV0>",
+        "<TON|T_INIT|F09|D3|S2-1-2-1|R0_H3P_B0|OV0>",
+        "<TON|T_INIT|F08|D3|S2-1-2-1|R0_H3P_B0|OV0>",
+        "<TON|T_INIT|F09|D3|S2-1-2-1|R0_H3P_B0|OV0>"
+      ],
+      "roundtrip_decode": {
+        "n_events_detected": 24,
+        "predicted_species": "gretit1",
+        "predicted_species_german": "Kohlmeise",
+        "species_confidence": 0.9656,
+        "predicted_meaning": "contact_food",
+        "meaning_confidence": 0.4985
+      }
+    }
+  },
+  "decoder_model_path": "<local>/projects\\ambracia-dolphin-acoustics\\hydro-analyse\\ergebnisse\\explorativ\\wave_v8_results\\birds_winter_de\\german_winter_birds_decoder.json"
+}

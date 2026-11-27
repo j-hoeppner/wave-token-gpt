@@ -1,0 +1,83 @@
+{
+  "metadata": {
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "publication_date": "2026-11-26",
+    "title": "Channel-Invariant Physics-Verified Event Tokenization, Polyphonic Bioacoustic Scaling Laws, and Grounded Sequence Audits Across Marine and Avian Taxa",
+    "creators": [
+      {
+        "name": "Höppner, Jonas",
+        "affiliation": "Independent Researcher",
+        "orcid": "0009-0004-4311-7708"
+      }
+    ],
+    "contributors": [
+      {
+        "name": "Viczian, Falk",
+        "affiliation": "Falk Viczian Solarboot-Projekte gemeinnützige GmbH",
+        "orcid": "0000-0002-2092-7634",
+        "type": "DataCollector"
+      }
+    ],
+    "description": "<p>Raw-audio self-supervised encoders and frame-level neural audio codecs leak hydrophone recording-site identity at near-ceiling accuracy across nine bottlenose dolphin (<em>Tursiops truncatus</em>) deployments (<code>AVES-bio</code>: 98.73%; <code>OpenWhistle-Wav2Vec2.0</code>: 95.24%; <code>Perch</code>: 86.98%; trained <code>Raw RVQ</code>: 86.03%; chance: 19.68%), causing a raw-audio sequence Transformer to underperform a latent-state Hidden Markov Model (HMM) under Leave-One-Site-Out (LOSO) ocean transfer (<code>-0.1712</code> nats). We introduce <strong>WAVE-Token v2 / v2_poly</strong>—a deterministic, physics-verified event tokenizer built atop three-way waveform subtraction (<code>tonal</code>, <code>periodic_pulse</code>, <code>impulse</code>, plus click-train/buzz tracking), Finite Scalar Quantization (FSQ) over orthonormal Legendre contour modes, harmonic richness bins, and 4-voice polyphonic slot assignment—coupled with <strong>WaveGPT</strong>, a causal RoPE Transformer with continuous log(&Delta;t) inter-call gap bias.</p><p>Evaluated across six pre-registered adversarial falsification gates, <code>WAVE-Token v2</code> cuts 9-site hydrophone leakage to 51.43% (<code>v2b</code> Clean-Wave RVQ: 26.03%) while improving 6-class <code>OpenWhistle</code> biological utility (53.75% linear / 55.00% MLP), retains 95.97% (<code>v2</code>) and 94.84% (<code>v2_poly</code>) nearest-FSQ stability under +3 dB real reef-and-boat clutter, and reverses the matched 4-way LOSO Transformer outcome to a <code>+0.4866</code>-nat win. Scaling <code>v2_poly</code> across 213,327 verified marine events yields a monotonic scaling law on sealed Mediterranean <em>Tursiops</em> (<code>Garraf_2024</code>), reaching <code>+1.8297</code> nats (<code>v8_open</code> 14.42M, Apache-2.0) and <code>+2.1349</code> nats (<code>v8_research</code> 2.75M) over HMMs, alongside grounded <code>OpenWhistle</code> 7-dolphin turn-taking (<code>ROC-AUC = 0.7082</code>, <em>p</em> = 1.496 &times; 10<sup>-181</sup>), zero-retraining transfer to 223 German winter bird clips (75.56% Great Tit call meaning, 21-recordist leakage &le; chance), and a double-blind Audio Turing Test (25.0% human-ear fool rate at &plusmn;0.0131 dB A-weighted loudness match). Bounded and negative results (including full-archive <code>DOLPHINFREE</code> 4-class imbalance) are reported verbatim.</p><p><strong>Licensing:</strong> Manuscript text is licensed under <strong>CC-BY-4.0</strong>. Standalone <code>wave_audit/</code> code and <code>v8_open</code> checkpoints are licensed under <strong>Apache-2.0</strong>; segregated <code>v8_research</code> checkpoints including NOAA DCLDE data are non-commercial research only.</p>",
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "language": "eng",
+    "version": "1.0.0",
+    "keywords": [
+      "bioacoustics",
+      "passive acoustic monitoring",
+      "WAVE-Token",
+      "WaveGPT",
+      "WAVE-AUDIT",
+      "finite scalar quantization",
+      "channel invariance",
+      "bioacoustic scaling laws",
+      "Tursiops truncatus",
+      "Megaptera novaeangliae",
+      "avian bioacoustics",
+      "physics-informed machine learning",
+      "Apache-2.0",
+      "CC-BY-4.0",
+      "open science"
+    ],
+    "notes": "Conceived, engineered, and self-funded independently by Jonas Höppner (Independent Researcher, Germany, ORCID 0009-0004-4311-7708) in spare time with no university or commercial employer affiliation. For transparency, Jonas Höppner also serves on a volunteer basis (ehrenamtlich, within the German statutory Ehrenamtspauschale) supporting Falk Viczian Solarboot-Projekte gemeinnützige GmbH (SolarWave 46; Falk Viczian, Field Expedition & Dataset Lead, ORCID 0000-0002-2092-7634), whose 2021 Gulf of Ambracia field recording motivated and served as a sealed out-of-sample benchmark. Manuscript: CC-BY-4.0; standalone wave_audit/ code and v8_open checkpoints: Apache-2.0; v8_research checkpoints: non-commercial research only. Replace TDCommons Defensive Publication A & B placeholder URLs in related_identifiers upon publication.",
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/j-hoeppner/wave-token-gpt",
+        "relation": "isSupplementedBy",
+        "resource_type": "software"
+      },
+      {
+        "identifier": "https://github.com/j-hoeppner/wave-audit",
+        "relation": "isSupplementedBy",
+        "resource_type": "software"
+      },
+      {
+        "identifier": "https://huggingface.co/j-h/wave-token-gpt-open",
+        "relation": "isSupplementedBy",
+        "resource_type": "other"
+      },
+      {
+        "identifier": "https://huggingface.co/j-h/wave-token-gpt-research",
+        "relation": "isSupplementedBy",
+        "resource_type": "other"
+      },
+      {
+        "identifier": "10.5281/zenodo.24551459",
+        "relation": "isSupplementedBy",
+        "resource_type": "software"
+      },
+      {
+        "identifier": "https://www.tdcommons.org/dpubs_series/REPLACE_WITH_TDCOMMONS_A_ID",
+        "relation": "isSupplementedBy",
+        "resource_type": "publication-technicalnote"
+      },
+      {
+        "identifier": "https://www.tdcommons.org/dpubs_series/REPLACE_WITH_TDCOMMONS_B_ID",
+        "relation": "isSupplementedBy",
+        "resource_type": "publication-technicalnote"
+      }
+    ]
+  }
+}

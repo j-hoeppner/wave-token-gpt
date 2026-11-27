@@ -1,0 +1,366 @@
+{
+  "schema": "wave_audit_v8_real_master_summary_v2",
+  "device": "cuda",
+  "presets_evaluated": [
+    "compact_3m",
+    "base_12m"
+  ],
+  "total_runtime_s": 10526.89,
+  "harvest_log": {
+    "open": {
+      "Garraf_2024_LOSO": {
+        "events": 4269,
+        "crops": 60
+      },
+      "DiNardo2023": {
+        "events": 14939,
+        "crops": 60
+      },
+      "NOAA_SanctSound": {
+        "events": 36000,
+        "crops": 61,
+        "reef_clutter_clips": 2,
+        "per_site_events": {
+          "SanctSound_GR01": 12698,
+          "SanctSound_SB01": 1803,
+          "SanctSound_FK01": 15208,
+          "SanctSound_CI01": 4830,
+          "SanctSound_MB01": 1005,
+          "SanctSound_OC02": 456
+        }
+      },
+      "OpenWhistle": {
+        "events": 4000,
+        "max_ow_cap_15pct": 4000,
+        "parquets_found": 14,
+        "utility_crops": 160,
+        "utility_classes": {
+          "OW_4": 30,
+          "OW_1": 26,
+          "OW_5": 27,
+          "OW_3": 26,
+          "OW_2": 31,
+          "OW_0": 20
+        }
+      }
+    },
+    "research": {
+      "NOAA_DCLDE_2011": {
+        "events": 6019,
+        "crops": 44,
+        "files_streamed": 12
+      },
+      "NOAA_DCLDE_2015": {
+        "events": 35,
+        "files_found": 2
+      },
+      "WHOI_Watkins": {
+        "events": 0,
+        "links_found": 0
+      },
+      "Orcasound_S3_NC": {
+        "events": 0,
+        "keys_found": 0
+      }
+    },
+    "controls": {
+      "DORI_SRKW": {
+        "events": 1224,
+        "jsonl": "/content/wave_v8_work/shards_open/control_dori_srkw.jsonl"
+      },
+      "Megaptera_Humpback": {
+        "events": 3624,
+        "sources": {
+          "Liana_Humpback": 1642,
+          "SanctSound_HI01": 1982
+        },
+        "jsonl": "/content/wave_v8_work/shards_open/control_megaptera_humpback.jsonl"
+      }
+    },
+    "errors": []
+  },
+  "gate1_verdict": {
+    "passed": true,
+    "v2_site_linear_acc": 0.5143,
+    "fair_raw_pcen_site_linear_acc": 0.6952,
+    "site_chance_acc": 0.1968,
+    "v2_bio_utility_linear_acc": 0.654,
+    "fair_raw_pcen_bio_utility_linear_acc": 0.7143
+  },
+  "gate1_external_hooks": {
+    "perch_2_0": {
+      "status": "unavailable",
+      "reason": "Pass --perch-dir pointing to local Perch 2.0 SavedModel weights (research-tier)."
+    },
+    "openwhistle_wav2vec2": {
+      "status": "evaluated",
+      "model_id": "dolphinteam/OpenWhistle-Wav2Vec2.0",
+      "dim": 768
+    },
+    "dolph2vec": {
+      "status": "unavailable",
+      "reason": "Pass --dolph2vec-ckpt pointing to local Dolph2Vec weights (research-tier)."
+    },
+    "aves_bio_openwhistle_44k": {
+      "status": "evaluated",
+      "model_id": "dolphinteam/AVES-bio-OpenWhistle-100pct-44kHz",
+      "dim": 768
+    },
+    "perch": {
+      "status": "evaluated",
+      "dim": 1280
+    }
+  },
+  "gate5_real_clutter": {
+    "gate": "gate5_clutter_robustness_real",
+    "clutter_source": "real_noaa_sanctsound_reef_plus_175hz_boat",
+    "clutter_db": 3.0,
+    "n_events_requested": 260,
+    "n_events_evaluated": 248,
+    "v1_exact_match_rate": 0.5806,
+    "v2_exact_match_rate": 0.7702,
+    "v2_nearest_fsq_match_rate": 0.9597,
+    "v2_median_shape_fsq_l1": 0.0,
+    "v1_mean_feature_cos": 0.9563,
+    "v2_mean_feature_cos": 0.9765,
+    "raw_rvq_mean_emb_cos": 0.9274,
+    "v2b_clean_rvq_mean_emb_cos": 0.9776,
+    "v2b_clean_rvq_code_match_rate": 0.7702,
+    "passed": true,
+    "runtime_s": 76.66
+  },
+  "track_verdicts": {
+    "v8_open_compact_3m_verdict": {
+      "gate": "gate6_honest_verdict",
+      "track": "open",
+      "verdict": "NULL_MARKOV_HMM_SUFFICIENT",
+      "summary": "Honest negative finding: Markov / latent-state HMM / Hawkes renewal or detector-thinning nulls explain the observed sequence statistics; publish transparently without syntax claims.",
+      "checklist": {
+        "gate2_beats_all_nulls_overall": true,
+        "gate2_beats_all_nulls_self_bout": false,
+        "gate2_beats_all_nulls_cross_motif": false,
+        "gate3_exceeds_minute5_thinning_null": true,
+        "gate4_separates_bearing_exchange_vs_solo": false
+      },
+      "gate1_hidden_site_acc": 0.8814,
+      "gate1_hidden_bio_utility_acc": 0.6991
+    },
+    "v8_open_base_12m_verdict": {
+      "gate": "gate6_honest_verdict",
+      "track": "open",
+      "verdict": "NULL_MARKOV_HMM_SUFFICIENT",
+      "summary": "Honest negative finding: Markov / latent-state HMM / Hawkes renewal or detector-thinning nulls explain the observed sequence statistics; publish transparently without syntax claims.",
+      "checklist": {
+        "gate2_beats_all_nulls_overall": true,
+        "gate2_beats_all_nulls_self_bout": false,
+        "gate2_beats_all_nulls_cross_motif": false,
+        "gate3_exceeds_minute5_thinning_null": false,
+        "gate4_separates_bearing_exchange_vs_solo": false
+      },
+      "gate1_hidden_site_acc": 0.873,
+      "gate1_hidden_bio_utility_acc": 0.7014
+    },
+    "v8_research_compact_3m_verdict": {
+      "gate": "gate6_honest_verdict",
+      "track": "research",
+      "verdict": "PASS_CROSS_MOTIF_STRUCTURE",
+      "summary": "WAVE-GPT outperforms all nulls (including latent-state HMM & Hawkes renewal) on cross-motif transitions AND Minute-5 surprisal exceeds the Noise-Injection Thinning Null.",
+      "checklist": {
+        "gate2_beats_all_nulls_overall": true,
+        "gate2_beats_all_nulls_self_bout": false,
+        "gate2_beats_all_nulls_cross_motif": true,
+        "gate3_exceeds_minute5_thinning_null": true,
+        "gate4_separates_bearing_exchange_vs_solo": false
+      },
+      "gate1_hidden_site_acc": 0.9497,
+      "gate1_hidden_bio_utility_acc": 0.7268
+    },
+    "v8_research_base_12m_verdict": {
+      "gate": "gate6_honest_verdict",
+      "track": "research",
+      "verdict": "NULL_MARKOV_HMM_SUFFICIENT",
+      "summary": "Honest negative finding: Markov / latent-state HMM / Hawkes renewal or detector-thinning nulls explain the observed sequence statistics; publish transparently without syntax claims.",
+      "checklist": {
+        "gate2_beats_all_nulls_overall": true,
+        "gate2_beats_all_nulls_self_bout": false,
+        "gate2_beats_all_nulls_cross_motif": false,
+        "gate3_exceeds_minute5_thinning_null": false,
+        "gate4_separates_bearing_exchange_vs_solo": false
+      },
+      "gate1_hidden_site_acc": 0.9582,
+      "gate1_hidden_bio_utility_acc": 0.7154
+    }
+  },
+  "gate2_4way_ablation_table": {
+    "raw_rvq": {
+      "n_params": 2797082,
+      "wave_gpt_nll": 6.2148,
+      "markov_1_nll": 6.1574,
+      "markov_2_nll": 6.3758,
+      "latent_state_hmm_nll": 6.0436,
+      "delta_vs_hmm_overall": {
+        "n": 4235,
+        "delta_mean_nats": -0.17124,
+        "ci95_lo": -0.23202,
+        "ci95_hi": -0.11281,
+        "significant_win": false
+      },
+      "delta_vs_hmm_self_bout": {
+        "n": 2495,
+        "delta_mean_nats": 0.03195,
+        "ci95_lo": -0.02981,
+        "ci95_hi": 0.08824,
+        "significant_win": false
+      },
+      "delta_vs_hmm_cross_motif": {
+        "n": 1740,
+        "delta_mean_nats": -0.46261,
+        "ci95_lo": -0.58109,
+        "ci95_hi": -0.35061,
+        "significant_win": false
+      },
+      "delta_vs_markov1_overall": {
+        "n": 4235,
+        "delta_mean_nats": -0.05737,
+        "ci95_lo": -0.14187,
+        "ci95_hi": 0.02546,
+        "significant_win": false
+      },
+      "beats_all_nulls_overall": false,
+      "beats_all_nulls_self_bout": false,
+      "beats_all_nulls_cross_motif": false
+    },
+    "v1": {
+      "n_params": 2756762,
+      "wave_gpt_nll": 2.083,
+      "markov_1_nll": 2.2444,
+      "markov_2_nll": 2.44,
+      "latent_state_hmm_nll": 2.3602,
+      "delta_vs_hmm_overall": {
+        "n": 4235,
+        "delta_mean_nats": 0.27718,
+        "ci95_lo": 0.25156,
+        "ci95_hi": 0.30355,
+        "significant_win": true
+      },
+      "delta_vs_hmm_self_bout": {
+        "n": 2495,
+        "delta_mean_nats": 0.30539,
+        "ci95_lo": 0.27994,
+        "ci95_hi": 0.33281,
+        "significant_win": true
+      },
+      "delta_vs_hmm_cross_motif": {
+        "n": 1740,
+        "delta_mean_nats": 0.23673,
+        "ci95_lo": 0.19273,
+        "ci95_hi": 0.2788,
+        "significant_win": true
+      },
+      "delta_vs_markov1_overall": {
+        "n": 4235,
+        "delta_mean_nats": 0.16145,
+        "ci95_lo": 0.13875,
+        "ci95_hi": 0.18697,
+        "significant_win": true
+      },
+      "beats_all_nulls_overall": true,
+      "beats_all_nulls_self_bout": false,
+      "beats_all_nulls_cross_motif": true
+    },
+    "v2": {
+      "n_params": 2738330,
+      "wave_gpt_nll": 10.8943,
+      "markov_1_nll": 11.5845,
+      "markov_2_nll": 11.3575,
+      "latent_state_hmm_nll": 11.3809,
+      "delta_vs_hmm_overall": {
+        "n": 4235,
+        "delta_mean_nats": 0.48662,
+        "ci95_lo": 0.42279,
+        "ci95_hi": 0.55401,
+        "significant_win": true
+      },
+      "delta_vs_hmm_self_bout": {
+        "n": 2495,
+        "delta_mean_nats": 0.45888,
+        "ci95_lo": 0.41182,
+        "ci95_hi": 0.51446,
+        "significant_win": true
+      },
+      "delta_vs_hmm_cross_motif": {
+        "n": 1740,
+        "delta_mean_nats": 0.52639,
+        "ci95_lo": 0.36688,
+        "ci95_hi": 0.67576,
+        "significant_win": true
+      },
+      "delta_vs_markov1_overall": {
+        "n": 4235,
+        "delta_mean_nats": 0.69025,
+        "ci95_lo": 0.60023,
+        "ci95_hi": 0.78172,
+        "significant_win": true
+      },
+      "beats_all_nulls_overall": true,
+      "beats_all_nulls_self_bout": false,
+      "beats_all_nulls_cross_motif": false
+    },
+    "v2b": {
+      "n_params": 2797082,
+      "wave_gpt_nll": 0.4543,
+      "markov_1_nll": 0.4922,
+      "markov_2_nll": 0.493,
+      "latent_state_hmm_nll": 0.4838,
+      "delta_vs_hmm_overall": {
+        "n": 4235,
+        "delta_mean_nats": 0.02948,
+        "ci95_lo": 0.01904,
+        "ci95_hi": 0.04034,
+        "significant_win": true
+      },
+      "delta_vs_hmm_self_bout": {
+        "n": 2495,
+        "delta_mean_nats": 0.03086,
+        "ci95_lo": 0.01964,
+        "ci95_hi": 0.04421,
+        "significant_win": true
+      },
+      "delta_vs_hmm_cross_motif": {
+        "n": 1740,
+        "delta_mean_nats": 0.0275,
+        "ci95_lo": 0.00625,
+        "ci95_hi": 0.05023,
+        "significant_win": true
+      },
+      "delta_vs_markov1_overall": {
+        "n": 4235,
+        "delta_mean_nats": 0.03786,
+        "ci95_lo": 0.02425,
+        "ci95_hi": 0.05049,
+        "significant_win": true
+      },
+      "beats_all_nulls_overall": false,
+      "beats_all_nulls_self_bout": false,
+      "beats_all_nulls_cross_motif": false
+    }
+  },
+  "megaptera_indomain_control_summary": {
+    "status": "ok",
+    "n_total_events": 3624,
+    "mean_nll_nats": {
+      "wave_gpt": 9.9475,
+      "unigram": 12.0886,
+      "markov_1": 11.4416,
+      "markov_2": 11.3357,
+      "within_minute_shuffle": 10.6909,
+      "latent_state_hmm": 10.2825,
+      "hawkes_renewal": 19.5898,
+      "dt_lognormal_hazard": 1.6797,
+      "hawkes_timing_nll": -2.522
+    },
+    "beats_all_nulls_overall": true,
+    "beats_all_nulls_self_bout": false,
+    "beats_all_nulls_cross_motif": false
+  }
+}

@@ -1,0 +1,30 @@
+WAVE-Token v2 & WAVE-GPT (WAVE-AUDIT v8)
+Copyright 2026 Jonas Höppner (Independent Researcher) & Contributors
+
+This repository contains software, reproducibility scripts, and documentation
+licensed under the Apache License, Version 2.0 (see LICENSE). Accompanying
+Paper 3 manuscript text and TDCommons defensive disclosure PDFs are licensed
+under CC-BY-4.0.
+
+Strict Model Weight Track Segregation & Provenance Notices:
+
+1. Track A — Open Apache-2.0 Weights (`https://huggingface.co/j-h/wave-token-gpt-open`):
+   Five checkpoints (`wave_gpt_v8_open_*.pt`) trained exclusively on 100%
+   U.S. Government Public Domain (NOAA SanctSound) and CC-BY-4.0 datasets
+   (DiNardo et al. 2023, OpenWhistle, DORI-SRKW, and DOLPHINFREE for Pass 5).
+   Contains ZERO NOAA DCLDE non-commercial audio, ZERO WHOI Watkins audio,
+   ZERO Orcasound CC-BY-NC-SA audio, and ZERO sealed Ambracian Gulf / Garraf
+   holdout recordings. Unrestricted Apache License 2.0.
+
+2. Track B — Research-Only Non-Commercial Weights
+   (`https://huggingface.co/j-h/wave-token-gpt-research`):
+   Four checkpoints (`wave_gpt_v8_research_*.pt`) additionally include
+   NOAA / Scripps DCLDE 2011 workshop recordings in their pretraining corpus.
+   These weights are strictly restricted to non-commercial academic,
+   conservation, and educational research and are NOT licensed under Apache-2.0.
+
+3. Synthetic Audio Demos (`docs/audio/*.wav`):
+   All audio files bundled under `docs/audio/` are 100% deterministically
+   synthesized waveforms generated from discrete WAVE-Token v2 / v2_poly
+   events via `decode_v2_to_wave`. No raw third-party field recordings are
+   redistributed in this repository.

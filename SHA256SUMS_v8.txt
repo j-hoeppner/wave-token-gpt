@@ -1,0 +1,14 @@
+# SHA-256 Checksums for WAVE-GPT v8 Checkpoints (9 files)
+# Generated 2026-11-26 from local verified checkpoints under wave_audit/
+# Track A (Apache-2.0): wave_audit/weights_v8_open/ (5 files) -> j-h/wave-token-gpt-open
+# Track B (Research-Only / Non-Commercial): wave_audit/weights_v8_research/ (4 files) -> j-h/wave-token-gpt-research
+
+da8bb2e7a238d94410b84898c2c2ed4f18c9be14a4bce600f197172b1ef1b7c2  wave_audit/weights_v8_open/wave_gpt_v8_open_compact_3m.pt
+1d4ddbc2953aa4143098367aa261c173ddaea534e50315a9f41b53794df3239d  wave_audit/weights_v8_open/wave_gpt_v8_open_base_12m.pt
+3b4b505c8cf05453c8d45b116f2b6a7b639cbc9bb0a0679e6037638f3cacad0d  wave_audit/weights_v8_open/wave_gpt_v8_open_poly_compact_3m.pt
+570102ef59a36a7cc7d38d8fedd6c0d8a40c38e4dbd7b4dddea46d1ae28cddeb  wave_audit/weights_v8_open/wave_gpt_v8_open_poly_base_12m.pt
+d1647e8d7da0b61b557e4b6ae236fcae93b430b083da25976796a30ff6f68aa4  wave_audit/weights_v8_open/wave_gpt_v8_open_poly_behavior_compact_3m.pt
+7d1fa908a8e6565a5304742902879cf7b8973bee0cca15f1d09ba399b875924b  wave_audit/weights_v8_research/wave_gpt_v8_research_compact_3m.pt
+97c9cd22d5373957d52328c8675e6538d963a01871101f34d8d849c2ca3f95d7  wave_audit/weights_v8_research/wave_gpt_v8_research_base_12m.pt
+0941eff61c7572d850b2e1a4e0af3cb70df7490e035208c97f21bd5d095c0657  wave_audit/weights_v8_research/wave_gpt_v8_research_poly_compact_3m.pt
+09a6399de1f75bb7633a566e1e12dd08c3fdf61d8a68131d680ca6ee1ec5397f  wave_audit/weights_v8_research/wave_gpt_v8_research_poly_base_12m.pt

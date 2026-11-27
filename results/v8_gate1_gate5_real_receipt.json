@@ -1,0 +1,359 @@
+{
+  "schema": "wave_audit_v8_real_gate1_gate5_v1",
+  "device": "cuda",
+  "gate1_real_multisite": {
+    "gate": "gate1_site_invariance_and_bio_utility",
+    "n_events": 315,
+    "n_sites": 9,
+    "n_motifs": 10,
+    "rvq_training": {
+      "raw_rvq": {
+        "codec_kind": "raw_rvq",
+        "n_waveforms": 315,
+        "epochs": 16,
+        "initial_loss": 0.87524,
+        "final_loss": 0.46152,
+        "loss_history": [
+          0.87524,
+          0.65628,
+          0.55728,
+          0.47176,
+          0.45683,
+          0.45318,
+          0.46812,
+          0.46551,
+          0.45203,
+          0.44403,
+          0.44828,
+          0.44774,
+          0.44132,
+          0.43618,
+          0.44105,
+          0.46152
+        ]
+      },
+      "v2b_clean_wave_rvq": {
+        "codec_kind": "clean_wave_v2b",
+        "n_waveforms": 315,
+        "epochs": 16,
+        "initial_loss": 0.47208,
+        "final_loss": 0.40935,
+        "loss_history": [
+          0.47208,
+          0.40689,
+          0.38786,
+          0.3947,
+          0.38705,
+          0.39742,
+          0.40714,
+          0.40903,
+          0.41107,
+          0.40195,
+          0.4047,
+          0.40868,
+          0.40904,
+          0.41552,
+          0.42078,
+          0.40935
+        ]
+      }
+    },
+    "external_hooks": {
+      "perch_2_0": {
+        "status": "unavailable",
+        "reason": "Pass --perch-dir pointing to local Perch 2.0 SavedModel weights (research-tier)."
+      },
+      "openwhistle_wav2vec2": {
+        "status": "evaluated",
+        "model_id": "dolphinteam/OpenWhistle-Wav2Vec2.0",
+        "dim": 768
+      },
+      "dolph2vec": {
+        "status": "unavailable",
+        "reason": "Pass --dolph2vec-ckpt pointing to local Dolph2Vec weights (research-tier)."
+      },
+      "aves_bio_openwhistle_44k": {
+        "status": "evaluated",
+        "model_id": "dolphinteam/AVES-bio-OpenWhistle-100pct-44kHz",
+        "dim": 768
+      },
+      "perch": {
+        "status": "evaluated",
+        "dim": 1280
+      }
+    },
+    "frontends": {
+      "fair_raw_pcen": {
+        "dim": 64,
+        "site_probe_within_tursiops": {
+          "n_samples": 315,
+          "n_classes": 9,
+          "chance_acc": 0.1968,
+          "linear_acc": 0.6952,
+          "linear_macro_f1": 0.5498,
+          "mlp_acc": 0.7587,
+          "mlp_macro_f1": 0.5948,
+          "silhouette": -0.1253
+        },
+        "bio_utility_probe_motif": {
+          "n_samples": 315,
+          "n_classes": 10,
+          "chance_acc": 0.6159,
+          "linear_acc": 0.7143,
+          "linear_macro_f1": 0.3651,
+          "mlp_acc": 0.7429,
+          "mlp_macro_f1": 0.3944,
+          "silhouette": 0.0394
+        },
+        "bio_utility_openwhistle": {
+          "n_samples": 160,
+          "n_classes": 6,
+          "chance_acc": 0.1938,
+          "linear_acc": 0.425,
+          "linear_macro_f1": 0.4199,
+          "mlp_acc": 0.4437,
+          "mlp_macro_f1": 0.444,
+          "silhouette": -0.0492
+        }
+      },
+      "raw_rvq": {
+        "dim": 64,
+        "site_probe_within_tursiops": {
+          "n_samples": 315,
+          "n_classes": 9,
+          "chance_acc": 0.1968,
+          "linear_acc": 0.8603,
+          "linear_macro_f1": 0.6476,
+          "mlp_acc": 0.8667,
+          "mlp_macro_f1": 0.6711,
+          "silhouette": -0.1021
+        },
+        "bio_utility_probe_motif": {
+          "n_samples": 315,
+          "n_classes": 10,
+          "chance_acc": 0.6159,
+          "linear_acc": 0.7429,
+          "linear_macro_f1": 0.3338,
+          "mlp_acc": 0.746,
+          "mlp_macro_f1": 0.3523,
+          "silhouette": -0.0322
+        },
+        "bio_utility_openwhistle": {
+          "n_samples": 160,
+          "n_classes": 6,
+          "chance_acc": 0.1938,
+          "linear_acc": 0.2188,
+          "linear_macro_f1": 0.1966,
+          "mlp_acc": 0.2437,
+          "mlp_macro_f1": 0.2309,
+          "silhouette": -0.0847
+        }
+      },
+      "wave_token_v1": {
+        "dim": 10,
+        "site_probe_within_tursiops": {
+          "n_samples": 315,
+          "n_classes": 9,
+          "chance_acc": 0.1968,
+          "linear_acc": 0.5365,
+          "linear_macro_f1": 0.4436,
+          "mlp_acc": 0.6063,
+          "mlp_macro_f1": 0.4981,
+          "silhouette": -0.1202
+        },
+        "bio_utility_probe_motif": {
+          "n_samples": 315,
+          "n_classes": 10,
+          "chance_acc": 0.6159,
+          "linear_acc": 0.619,
+          "linear_macro_f1": 0.1536,
+          "mlp_acc": 0.6603,
+          "mlp_macro_f1": 0.2703,
+          "silhouette": -0.1945
+        },
+        "bio_utility_openwhistle": {
+          "n_samples": 160,
+          "n_classes": 6,
+          "chance_acc": 0.1938,
+          "linear_acc": 0.4875,
+          "linear_macro_f1": 0.447,
+          "mlp_acc": 0.5125,
+          "mlp_macro_f1": 0.4977,
+          "silhouette": -0.0557
+        }
+      },
+      "wave_token_v2_fsq": {
+        "dim": 13,
+        "site_probe_within_tursiops": {
+          "n_samples": 315,
+          "n_classes": 9,
+          "chance_acc": 0.1968,
+          "linear_acc": 0.5143,
+          "linear_macro_f1": 0.4473,
+          "mlp_acc": 0.5079,
+          "mlp_macro_f1": 0.4358,
+          "silhouette": -0.0842
+        },
+        "bio_utility_probe_motif": {
+          "n_samples": 315,
+          "n_classes": 10,
+          "chance_acc": 0.6159,
+          "linear_acc": 0.654,
+          "linear_macro_f1": 0.2844,
+          "mlp_acc": 0.6698,
+          "mlp_macro_f1": 0.3424,
+          "silhouette": -0.1597
+        },
+        "bio_utility_openwhistle": {
+          "n_samples": 160,
+          "n_classes": 6,
+          "chance_acc": 0.1938,
+          "linear_acc": 0.5375,
+          "linear_macro_f1": 0.5076,
+          "mlp_acc": 0.55,
+          "mlp_macro_f1": 0.5143,
+          "silhouette": 0.0112
+        }
+      },
+      "v2b_clean_wave_rvq": {
+        "dim": 64,
+        "site_probe_within_tursiops": {
+          "n_samples": 315,
+          "n_classes": 9,
+          "chance_acc": 0.1968,
+          "linear_acc": 0.2603,
+          "linear_macro_f1": 0.1547,
+          "mlp_acc": 0.3111,
+          "mlp_macro_f1": 0.2277,
+          "silhouette": -0.4633
+        },
+        "bio_utility_probe_motif": {
+          "n_samples": 315,
+          "n_classes": 10,
+          "chance_acc": 0.6159,
+          "linear_acc": 0.5873,
+          "linear_macro_f1": 0.1581,
+          "mlp_acc": 0.5937,
+          "mlp_macro_f1": 0.1938,
+          "silhouette": -0.4569
+        },
+        "bio_utility_openwhistle": {
+          "n_samples": 160,
+          "n_classes": 6,
+          "chance_acc": 0.1938,
+          "linear_acc": 0.4062,
+          "linear_macro_f1": 0.3721,
+          "mlp_acc": 0.4,
+          "mlp_macro_f1": 0.3703,
+          "silhouette": -0.153
+        }
+      },
+      "openwhistle_wav2vec2": {
+        "dim": 768,
+        "site_probe_within_tursiops": {
+          "n_samples": 315,
+          "n_classes": 9,
+          "chance_acc": 0.1968,
+          "linear_acc": 0.9524,
+          "linear_macro_f1": 0.8023,
+          "mlp_acc": 0.9429,
+          "mlp_macro_f1": 0.7331,
+          "silhouette": 0.07
+        },
+        "bio_utility_openwhistle": {
+          "n_samples": 160,
+          "n_classes": 6,
+          "chance_acc": 0.1938,
+          "linear_acc": 0.7812,
+          "linear_macro_f1": 0.7808,
+          "mlp_acc": 0.8,
+          "mlp_macro_f1": 0.7955,
+          "silhouette": 0.1216
+        }
+      },
+      "aves_bio_openwhistle_44k": {
+        "dim": 768,
+        "site_probe_within_tursiops": {
+          "n_samples": 315,
+          "n_classes": 9,
+          "chance_acc": 0.1968,
+          "linear_acc": 0.9873,
+          "linear_macro_f1": 0.8807,
+          "mlp_acc": 0.9778,
+          "mlp_macro_f1": 0.765,
+          "silhouette": 0.4269
+        },
+        "bio_utility_openwhistle": {
+          "n_samples": 160,
+          "n_classes": 6,
+          "chance_acc": 0.1938,
+          "linear_acc": 0.4125,
+          "linear_macro_f1": 0.4143,
+          "mlp_acc": 0.425,
+          "mlp_macro_f1": 0.4243,
+          "silhouette": -0.0321
+        }
+      },
+      "perch": {
+        "dim": 1280,
+        "site_probe_within_tursiops": {
+          "n_samples": 315,
+          "n_classes": 9,
+          "chance_acc": 0.1968,
+          "linear_acc": 0.8698,
+          "linear_macro_f1": 0.6009,
+          "mlp_acc": 0.8571,
+          "mlp_macro_f1": 0.5837,
+          "silhouette": -0.1397
+        },
+        "bio_utility_openwhistle": {
+          "n_samples": 160,
+          "n_classes": 6,
+          "chance_acc": 0.1938,
+          "linear_acc": 0.2062,
+          "linear_macro_f1": 0.198,
+          "mlp_acc": 0.25,
+          "mlp_macro_f1": 0.2292,
+          "silhouette": -0.1204
+        }
+      }
+    },
+    "gate1_verdict": {
+      "passed": true,
+      "v2_site_linear_acc": 0.5143,
+      "fair_raw_pcen_site_linear_acc": 0.6952,
+      "site_chance_acc": 0.1968,
+      "v2_bio_utility_linear_acc": 0.654,
+      "fair_raw_pcen_bio_utility_linear_acc": 0.7143
+    },
+    "runtime_s": 29.47,
+    "openwhistle_bio_utility_n": 160,
+    "openwhistle_bio_utility_classes": {
+      "OW_4": 30,
+      "OW_1": 26,
+      "OW_5": 27,
+      "OW_3": 26,
+      "OW_2": 31,
+      "OW_0": 20
+    }
+  },
+  "gate5_real_clutter": {
+    "gate": "gate5_clutter_robustness_real",
+    "clutter_source": "real_noaa_sanctsound_reef_plus_175hz_boat",
+    "clutter_db": 3.0,
+    "n_events_requested": 260,
+    "n_events_evaluated": 248,
+    "v1_exact_match_rate": 0.5806,
+    "v2_exact_match_rate": 0.7702,
+    "v2_nearest_fsq_match_rate": 0.9597,
+    "v2_median_shape_fsq_l1": 0.0,
+    "v1_mean_feature_cos": 0.9563,
+    "v2_mean_feature_cos": 0.9765,
+    "raw_rvq_mean_emb_cos": 0.9274,
+    "v2b_clean_rvq_mean_emb_cos": 0.9776,
+    "v2b_clean_rvq_code_match_rate": 0.7702,
+    "passed": true,
+    "runtime_s": 76.66
+  },
+  "runtime_s": 557.68
+}
